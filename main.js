@@ -1,6 +1,7 @@
 ﻿// Categories reflect the subject of each existing project; a project can span disciplines.
 const projectCategories = {
   '22': ['architecture', 'computation'],
+  '23': ['architecture', 'computation'],
   '19': ['urbanism', 'computation'],
   '02': ['computation'],
   '03': ['computation'],
@@ -70,7 +71,7 @@ filterProjects('all');
 // Featured projects rotate automatically every five seconds.
 const heroContainer = document.getElementById('heroSlides');
 if (heroContainer) {
-  const featured = ['07', '05', '08', '13', '02'].map(id => projects.find(project => project.id === id)).filter(project => project?.image);
+  const featured = ['23', '05', '08', '13', '02'].map(id => projects.find(project => project.id === id)).filter(project => project?.image);
   let activeSlide = 0;
   const dots = document.getElementById('heroDots');
   const slides = featured.map((project, index) => {

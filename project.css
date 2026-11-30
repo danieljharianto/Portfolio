@@ -95,6 +95,8 @@ body { --detail-width: 1200px; }
 .image-block-text { font-size: 13px; line-height: 1.4; }
 .image-block-full-desc, .image-block-duo-desc { max-width: 760px; }
 .image-block-duo-photos, .feature-photos-small { gap: var(--gutter); }
+/* A feature block with two media stacks them top and bottom at the same width. */
+.feature-photos-small > :only-child { grid-column: 1 / -1; }
 /* Description follows along as its (often taller) photo scrolls by. */
 .image-block:not(.image-block--full):not(.image-block--duo) .image-block-desc {
   align-self: start;
