@@ -11,6 +11,7 @@
   --ink: rgba(0, 0, 0, .85);
   --muted: rgba(0, 0, 0, .4);
   --line: rgba(0, 0, 0, .2);
+  --accent: #1c3e21; /* dark green from the Latent Ground logo: grid marks, thumbnail veil, active filter */
   --mono: var(--font-body);
   font-family: var(--font-body);
   font-synthesis: none;
@@ -42,14 +43,45 @@ h1 { max-width: 529px; font-size: var(--heading-size); font-weight: 400; line-he
 
 .filters button, .about-tab { background: none; border: 0; border-bottom: 2px solid transparent; padding: 4px 0; cursor: pointer; font-style: normal !important; font-synthesis: none; font-variation-settings: 'slnt' 0, 'ital' 0; font-size: 18px; font-weight: 700; line-height: 1.1; letter-spacing: 0; color: #716c69; }
 .filters button:hover, .about-tab:hover { color: var(--ink); }
-.filters button[aria-pressed=true] { color: var(--ink); border-bottom-color: currentColor; }
+.filters button[aria-pressed=true] { color: var(--accent); border-bottom-color: currentColor; }
 .about-tab { flex-shrink: 0; margin-left: auto; font-family: var(--font-body); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
-/* Project index: edge-to-edge image tiles (after kaizhang.io); captions fade in on hover or keyboard focus. */
-.project-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
-.project-card { position: relative; display: block; overflow: hidden; color: #fff; }
+/* Project index (after ecosistemaurbano.com): a 3-column sheet of 16:9 tiles with thin white gutters,
+   and a green "+" registration mark at every grid crossing. Captions fade in over a dark gradient on hover or keyboard focus. */
+.project-list { --grid-gap: 18px; --mark: 14px; --mark-w: 2px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--grid-gap); padding: calc(var(--mark) / 2); }
+.project-card { position: relative; isolation: isolate; }
+.project-card { display: block; color: #fff; }
 .project-card[hidden] { display: none; }
-.project-image-wrap { position: relative; overflow: hidden; aspect-ratio: 32 / 25; background: #f4f4f4; }
+/* Marks sit in the gutters: this layer reaches half a gutter past each edge, so the four crosses land on the crossings. */
+.project-card::before {
+  --g: linear-gradient(var(--accent), var(--accent));
+  --h: calc(var(--mark) / 2 - var(--mark-w) / 2);
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: calc(var(--grid-gap) / -2 - var(--mark) / 2);
+  background:
+    var(--g) left 0 top var(--h) / var(--mark) var(--mark-w) no-repeat,
+    var(--g) left var(--h) top 0 / var(--mark-w) var(--mark) no-repeat,
+    var(--g) right 0 top var(--h) / var(--mark) var(--mark-w) no-repeat,
+    var(--g) right var(--h) top 0 / var(--mark-w) var(--mark) no-repeat,
+    var(--g) left 0 bottom var(--h) / var(--mark) var(--mark-w) no-repeat,
+    var(--g) left var(--h) bottom 0 / var(--mark-w) var(--mark) no-repeat,
+    var(--g) right 0 bottom var(--h) / var(--mark) var(--mark-w) no-repeat,
+    var(--g) right var(--h) bottom 0 / var(--mark-w) var(--mark) no-repeat;
+}
+.project-image-wrap { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #f4f4f4; }
+/* Thumbnail intro veil (added by main.js): theme word -> line pattern -> green tint -> image. */
+.project-intro { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; background: #fff; pointer-events: none; transition: background-color .3s ease, opacity .6s ease; }
+.project-intro::after { content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity .25s ease; }
+.project-intro.is-stripes::after { opacity: 1; background: repeating-linear-gradient(45deg, var(--accent) 0 1px, transparent 1px 5px); }
+.project-intro.is-rings::after { opacity: 1; background: repeating-radial-gradient(circle at 50% 50%, var(--accent) 0 1px, transparent 1px 6px); }
+.project-intro.is-tint { background-color: rgba(28, 62, 33, .55); }
+.project-intro.is-tint::after { opacity: .5; }
+.project-intro.is-done { opacity: 0; }
+.intro-word { position: relative; z-index: 1; font-size: clamp(15px, 1.6vw, 22px); font-weight: 600; line-height: 1; text-transform: lowercase; color: var(--accent); opacity: .65; transition: opacity .25s ease; }
+/* While the hatching shows, the pale word turns solid green with a white outline over the lines; it hides for the tint. */
+.project-intro.is-stripes .intro-word, .project-intro.is-rings .intro-word { opacity: 1;
+  text-shadow: -1.2px 0 #fff, 1.2px 0 #fff, 0 -1.2px #fff, 0 1.2px #fff, -.9px -.9px #fff, .9px -.9px #fff, -.9px .9px #fff, .9px .9px #fff; }
+.project-intro.is-tint .intro-word { opacity: 0; }
 .project-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.001); transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
 .project-card:hover .project-img, .project-card:focus-visible .project-img { transform: scale(1.03); }
 .project-caption { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding: 40px 16px 14px; background: linear-gradient(rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, .65)); opacity: 0; transition: opacity .25s; }
@@ -74,7 +106,7 @@ h1 { max-width: 529px; font-size: var(--heading-size); font-weight: 400; line-he
 @media (max-width: 1000px) {
   .intro { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
   .intro h1 { grid-column: 2; }
-  .project-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-list { grid-template-columns: repeat(2, minmax(0, 1fr)); --grid-gap: 14px; }
   .work-toolbar { gap: 20px; }
   .filters { gap: 12px 24px; }
 }
@@ -89,7 +121,7 @@ h1 { max-width: 529px; font-size: var(--heading-size); font-weight: 400; line-he
   .filters { gap: 10px 20px; }
   .filters button, .about-tab { font-size: 16px; }
 
-  .project-list { grid-template-columns: 1fr; }
+  .project-list { grid-template-columns: 1fr; --grid-gap: 12px; }
   .site-footer { grid-template-columns: 1fr; }
   .footer-links { grid-column: 1; gap: 12px 20px; }
 }

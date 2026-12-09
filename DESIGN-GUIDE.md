@@ -35,4 +35,4 @@ Correction: the remote Figma SF Pro source is removed. Tabs request only a local
 
 Row height adjustment: desktop/tablet project rows increased from 120px to 150px to show more content. Mobile preview height is also 150px; stacked mobile rows retain automatic height.
 
-Project detail sizing: content maximum width 1500px, retaining responsive outer margins. Project title 24px; overview highlight 16px; location and gallery headings 15px; descriptions, year, metadata, and categories 13px. Navigation retains the homepage's 18px/16px desktop/mobile scale. All use shared SF Pro typography.
+Project detail sizing: content maximum width 1500px, retaining responsive outer margins. Project title 24px; overview highlight 16px; location and gallery headings 15px; overview and gallery descriptions 15px (line-height 1.5); year, metadata, and categories 13px. Navigation retains the homepage's 18px/16px desktop/mobile scale. All use shared SF Pro typography.

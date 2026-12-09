@@ -3,6 +3,8 @@ const projectCategories = {
   '22': ['architecture', 'computation'],
   '23': ['architecture', 'computation'],
   '19': ['urbanism', 'computation'],
+  '24': ['computation'],
+  '01': ['computation'],
   '02': ['computation'],
   '03': ['computation'],
   '04': ['computation'],
@@ -53,8 +55,73 @@ const cards = projects.map((project, index) => {
   if (line) caption.append(element('p', 'project-medium', line));
   card.append(media, caption);
   grid.append(card);
-  return { card, categories: projectCategories[project.id] || [] };
+  return { card, project, categories: projectCategories[project.id] || [] };
 });
+// Thumbnail veil (after the ecosistemaurbano.com opening): the tile shows one of the project's themes,
+// flashes a line pattern, passes through a green tint, and reveals its image again.
+// It plays once as each tile scrolls into view, then now and then on a random visible tile that is not hovered.
+const veilPatterns = ['is-stripes', 'is-rings'];
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pick = list => list[Math.floor(Math.random() * list.length)];
+const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+// The word is one of the project's own themes (urbanism, architecture, computation, writing), picked at random.
+const themes = ['urbanism', 'architecture', 'computation', 'writing'];
+const focusTopic = (project, categories) => pick(categories.length ? categories : themes);
+const playing = new WeakSet();
+async function playVeil({ card, project, categories }, { intro = false } = {}) {
+  if (playing.has(card)) return;
+  playing.add(card);
+  const wrap = card.querySelector('.project-image-wrap');
+  const img = card.querySelector('.project-img');
+  let veil = wrap.querySelector('.project-intro');
+  if (!veil) {
+    // Idle replay: fade a fresh veil in over the image first.
+    veil = element('div', 'project-intro is-done');
+    veil.setAttribute('aria-hidden', 'true');
+    veil.append(element('span', 'intro-word', focusTopic(project, categories)));
+    wrap.append(veil);
+    veil.getBoundingClientRect();
+    veil.classList.remove('is-done');
+    await wait(1100);
+  } else await wait(150 + Math.random() * 900);
+  if (!veil.isConnected) return playing.delete(card);
+  veil.classList.add(pick(veilPatterns));
+  await wait(450 + Math.random() * 400);
+  if (intro && img && !img.complete) await new Promise(resolve => { img.addEventListener('load', resolve, { once: true }); img.addEventListener('error', resolve, { once: true }); });
+  veil.classList.add('is-tint');
+  await wait(350 + Math.random() * 300);
+  veil.classList.add('is-done');
+  await wait(700);
+  veil.remove();
+  playing.delete(card);
+}
+if (!reduceMotion && 'IntersectionObserver' in window) {
+  const onScreen = new Set();
+  const introDone = new WeakSet();
+  const seen = new IntersectionObserver(entries => entries.forEach(entry => {
+    const item = cards.find(({ card }) => card === entry.target);
+    if (!entry.isIntersecting) { onScreen.delete(item); return; }
+    onScreen.add(item);
+    if (!introDone.has(item.card)) { introDone.add(item.card); playVeil(item, { intro: true }); }
+  }), { threshold: .25 });
+  cards.forEach(item => {
+    const veil = element('div', 'project-intro');
+    veil.setAttribute('aria-hidden', 'true');
+    veil.append(element('span', 'intro-word', focusTopic(item.project, item.categories)));
+    item.card.querySelector('.project-image-wrap').append(veil);
+    // Hovering or focusing a tile clears its veil at once.
+    const clear = () => item.card.querySelector('.project-intro')?.remove();
+    item.card.addEventListener('mouseenter', clear);
+    item.card.addEventListener('focus', clear);
+    seen.observe(item.card);
+  });
+  const idle = () => {
+    const candidates = [...onScreen].filter(({ card }) => !card.hidden && !card.matches(':hover, :focus-visible') && !playing.has(card));
+    if (candidates.length && !document.hidden) playVeil(pick(candidates));
+    setTimeout(idle, 2500 + Math.random() * 3000);
+  };
+  setTimeout(idle, 4000);
+}
 function filterProjects(category) {
   let visible = 0;
   cards.forEach(({ card, categories }) => {

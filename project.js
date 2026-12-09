@@ -145,12 +145,12 @@ if (imgs.length > 0) {
 
       return `
         <div class="image-block image-block--full">
-          <div class="grid-img-wrap" data-src="${src}">
+          ${src ? `<div class="grid-img-wrap" data-src="${src}">
             <div class="grid-img-inner">
               ${media(src, `${title || p.title}`)}
 
             </div>
-          </div>
+          </div>` : ''}
           ${title || text ? `
             <div class="image-block-full-desc">
               ${title ? `<h4 class="image-block-title">${title}</h4>` : ''}
