@@ -16,18 +16,21 @@
 </head>
 <body class="home-page">
   <a class="skip-link" href="#work">Skip to work</a>
-  <header class="site-header">
-    <a href="index.html" class="brand" aria-label="Latent Territories home"><img class="brand-image" src="Image/Logo_Main.png" alt="Latent Territories" /></a>
-    <p class="site-name">Daniel Harianto</p>
-</header>
-  <main>
-    <section class="intro" aria-labelledby="intro-title">
-      <h1 id="intro-title">A design and research practice<br />translating systems into spatial,<br />digital, and physical experiences.</h1>
-    </section>
+  <!-- Cover: the first screen is the header and the featured-project slideshow, filling the viewport; the grid follows on scroll. -->
+  <div class="home-cover">
+    <header class="site-header">
+      <a href="index.html" class="brand" aria-label="Latent Territories home"><img class="brand-image" src="Image/Logo_Main.png" alt="Latent Territories" /></a>
+      <div class="home-intro">
+        <p class="site-name"><a href="about.html">Daniel Harianto</a></p>
+        <h1 id="intro-title">A design and research practice<br />translating systems into spatial,<br />digital, and physical experiences.</h1>
+      </div>
+    </header>
     <section class="home-slideshow" aria-label="Featured projects" aria-roledescription="carousel">
       <div id="heroSlides" class="hero-slides"></div>
       <div id="heroDots" class="hero-dots" aria-label="Choose featured project"></div>
     </section>
+  </div>
+  <main>
     <section class="work" id="work" aria-label="Selected work">
       <div class="work-toolbar">
         <div class="filters" role="group" aria-label="Filter projects">
