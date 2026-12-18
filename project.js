@@ -72,6 +72,10 @@ if (protoWrap) {
 }
 
 // 9. Image grid — extra images or placeholders
+// A 'full' block with controls: true gets a click-to-play video with sound (optional poster).
+const player = (src, alt, poster) =>
+  `<video class="has-controls" src="${src}" ${poster ? `poster="${poster}"` : ''} aria-label="${alt}" controls playsinline preload="metadata"></video>`;
+
 const grid = document.getElementById('projectImageGrid');
 const imgs = p.images ? p.images : [];
 
@@ -147,7 +151,7 @@ if (imgs.length > 0) {
         <div class="image-block image-block--full">
           ${src ? `<div class="grid-img-wrap" data-src="${src}">
             <div class="grid-img-inner">
-              ${media(src, `${title || p.title}`)}
+              ${img.controls ? player(src, title || p.title, img.poster) : media(src, `${title || p.title}`)}
 
             </div>
           </div>` : ''}
