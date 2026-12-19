@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<!-- Drawn at the 1200px detail-page width: 13px text here equals the project metadata on the page, one step below the 15px description. -->
+<style>text{font-family:'Neue Montreal','PP Neue Montreal','Helvetica Neue',Helvetica,Arial,system-ui,sans-serif;font-size:13px;fill:#111}.b{font-weight:600}.w{fill:#fff}.g{fill:#767676}.n{font-size:12px}.m{letter-spacing:3px}.box{fill:#fff;stroke:#555;stroke-width:1.2}.pill{fill:#555}.frame{fill:none;stroke:#bbb;stroke-width:1.2;stroke-dasharray:3 4}.l{fill:none;stroke:#555;stroke-width:1.5}.d{stroke-dasharray:6 5}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1 8.5 5 2 9" fill="none" stroke="#555" stroke-width="1.5"/></marker></defs>
+<rect y="0" width="1200" height="610" fill="#fff"/>
+<path d="M476 108H724" class="l" marker-end="url(#a)"/>
+<path d="M820 156V248" class="l" marker-end="url(#a)"/>
+<path d="M820 344V448" class="l" marker-end="url(#a)"/>
+<path d="M724 496H476" class="l" marker-end="url(#a)"/>
+<path d="M380 448V344" class="l" marker-end="url(#a)"/>
+<path d="M380 248V156" class="l" marker-end="url(#a)"/>
+<path d="M264 296C200 296 170 275 170 228" class="l d" marker-end="url(#a)"/>
+<path d="M170 176C170 130 200 108 264 108" class="l d" marker-end="url(#a)"/>
+<path d="M936 296C1000 296 1030 280 1030 237" class="l d" marker-end="url(#a)"/>
+<path d="M1030 167C1030 130 1000 108 936 108" class="l d" marker-end="url(#a)"/>
+<rect x="530" y="91" width="140" height="34" rx="17" class="pill"/>
+<text x="600" y="112.6" text-anchor="middle" class="w">Manual Trigger</text>
+<rect x="530" y="479" width="140" height="34" rx="17" class="pill"/>
+<text x="600" y="500.6" text-anchor="middle" class="w">AI Processing</text>
+<rect x="310" y="379" width="140" height="34" rx="17" class="pill"/>
+<text x="380" y="400.6" text-anchor="middle" class="w">Continue</text>
+<rect x="750" y="379" width="140" height="34" rx="17" class="pill"/>
+<text x="820" y="400.6" text-anchor="middle" class="w">Continue</text>
+<rect x="100" y="185" width="140" height="34" rx="17" class="pill"/>
+<text x="170" y="206.6" text-anchor="middle" class="w">Replay the song</text>
+<rect x="960" y="176" width="140" height="52" rx="17" class="pill"/>
+<text x="1030" y="198.1" text-anchor="middle" class="w">Reset</text>
+<text x="1030" y="215.1" text-anchor="middle" class="w">Recording</text>
+<rect x="290" y="66" width="180" height="84" rx="12" class="box"/>
+<text x="380" y="95.6" text-anchor="middle" class="">Arrange the</text>
+<text x="380" y="112.6" text-anchor="middle" class="">figures in</text>
+<text x="380" y="129.6" text-anchor="middle" class="">desired places</text>
+<circle cx="290" cy="108" r="11.5" fill="#111"/>
+<text x="290" y="112.6" text-anchor="middle" class="b w n">1</text>
+<rect x="730" y="66" width="180" height="84" rx="12" class="box"/>
+<text x="820" y="95.6" text-anchor="middle" class="">Pulling each chain</text>
+<text x="820" y="112.6" text-anchor="middle" class="">to start recording</text>
+<text x="820" y="129.6" text-anchor="middle" class="">samples</text>
+<circle cx="910" cy="108" r="11.5" fill="#111"/>
+<text x="910" y="112.6" text-anchor="middle" class="b w n">2</text>
+<rect x="730" y="254" width="180" height="84" rx="12" class="box"/>
+<text x="820" y="292.1" text-anchor="middle" class="">Preview recorded</text>
+<text x="820" y="309.1" text-anchor="middle" class="">sample sounds</text>
+<circle cx="910" cy="296" r="11.5" fill="#111"/>
+<text x="910" y="300.6" text-anchor="middle" class="b w n">3</text>
+<rect x="730" y="454" width="180" height="84" rx="12" class="box"/>
+<text x="820" y="483.6" text-anchor="middle" class="">Twist the knob to</text>
+<text x="820" y="500.6" text-anchor="middle" class="">create preferred</text>
+<text x="820" y="517.6" text-anchor="middle" class="">music genre</text>
+<circle cx="910" cy="496" r="11.5" fill="#111"/>
+<text x="910" y="500.6" text-anchor="middle" class="b w n">4</text>
+<rect x="290" y="454" width="180" height="84" rx="12" class="box"/>
+<text x="380" y="492.1" text-anchor="middle" class="">AI generated</text>
+<text x="380" y="509.1" text-anchor="middle" class="">tapping rhythm</text>
+<circle cx="290" cy="496" r="11.5" fill="#111"/>
+<text x="290" y="500.6" text-anchor="middle" class="b w n">5</text>
+<rect x="290" y="254" width="180" height="84" rx="12" class="box"/>
+<text x="380" y="292.1" text-anchor="middle" class="">Playing generated</text>
+<text x="380" y="309.1" text-anchor="middle" class="">tapped song</text>
+<circle cx="290" cy="296" r="11.5" fill="#111"/>
+<text x="290" y="300.6" text-anchor="middle" class="b w n">6</text>
+<text x="380" y="28.1" text-anchor="middle" class="b ">Chosen Specific</text>
+<text x="380" y="45.1" text-anchor="middle" class="b ">Material</text>
+<text x="380" y="566.1" text-anchor="middle" class="b ">Tap Classification Process</text>
+<text x="380" y="583.1" text-anchor="middle" class="b ">(drum, snare, hi hat, etc)</text>
+<text x="820" y="566.1" text-anchor="middle" class="b ">Genre options</text>
+<text x="820" y="583.1" text-anchor="middle" class="b ">(pop, latin, jazz, rock, funk, RnB)</text>
+</svg>

@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="722" viewBox="0 0 1200 722">
+<!-- Drawn at the 1200px detail-page width: 13px text here equals the project metadata on the page, one step below the 15px description. -->
+<style>text{font-family:'Neue Montreal','PP Neue Montreal','Helvetica Neue',Helvetica,Arial,system-ui,sans-serif;font-size:13px;fill:#111}.b{font-weight:600}.w{fill:#fff}.g{fill:#767676}.n{font-size:12px}.m{letter-spacing:3px}.box{fill:#fff;stroke:#555;stroke-width:1.2}.pill{fill:#555}.frame{fill:none;stroke:#bbb;stroke-width:1.2;stroke-dasharray:3 4}.l{fill:none;stroke:#555;stroke-width:1.5}.d{stroke-dasharray:6 5}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1 8.5 5 2 9" fill="none" stroke="#555" stroke-width="1.5"/></marker></defs>
+<rect y="0" width="1200" height="722" fill="#fff"/>
+<text x="430" y="18.6" text-anchor="middle" class="b ">Genre options</text>
+<text x="745" y="18.6" text-anchor="middle" class="b ">Binary encoding</text>
+<text x="1020" y="18.6" text-anchor="middle" class="b ">Tapping result</text>
+<path d="M190 377.0H270" class="l"/>
+<path d="M270 377.0V104Q270 82 292 82H346" class="l" marker-end="url(#a)"/>
+<path d="M270 377.0V222Q270 200 292 200H346" class="l" marker-end="url(#a)"/>
+<path d="M270 377.0V340Q270 318 292 318H346" class="l" marker-end="url(#a)"/>
+<path d="M270 377.0V414Q270 436 292 436H346" class="l" marker-end="url(#a)"/>
+<path d="M270 377.0V532Q270 554 292 554H346" class="l" marker-end="url(#a)"/>
+<path d="M270 377.0V650Q270 672 292 672H346" class="l" marker-end="url(#a)"/>
+<rect x="10" y="327" width="180" height="100" rx="12" class="box"/>
+<text x="100" y="373.1" text-anchor="middle" class="b ">AI generated</text>
+<text x="100" y="390.1" text-anchor="middle" class="b ">tapping rhythm</text>
+<rect x="360" y="65" width="140" height="34" rx="17" class="pill"/>
+<text x="430" y="86.6" text-anchor="middle" class="w">Pop</text>
+<rect x="560" y="32" width="639" height="100" rx="14" class="box"/><rect x="848" y="37" width="346" height="90" rx="11" class="box"/><path d="M660 42V122" class="l"/>
+<text x="584" y="56.6" text-anchor="start" class="">Hi hat</text>
+<text x="746" y="56.6" text-anchor="middle" class="m">10101010</text>
+<rect x="890" y="44" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="52" r="3.5" fill="#111"/>
+<rect x="962" y="44" width="10" height="16" fill="#111"/>
+<circle cx="1003" cy="52" r="3.5" fill="#111"/>
+<rect x="1034" y="44" width="10" height="16" fill="#111"/>
+<circle cx="1075" cy="52" r="3.5" fill="#111"/>
+<rect x="1106" y="44" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="52" r="3.5" fill="#111"/>
+<text x="584" y="76.6" text-anchor="start" class="">Snare</text>
+<text x="746" y="76.6" text-anchor="middle" class="m">00100010</text>
+<circle cx="895" cy="72" r="3.5" fill="#111"/>
+<circle cx="931" cy="72" r="3.5" fill="#111"/>
+<rect x="962" y="64" width="10" height="16" fill="#111"/>
+<circle cx="1003" cy="72" r="3.5" fill="#111"/>
+<circle cx="1039" cy="72" r="3.5" fill="#111"/>
+<circle cx="1075" cy="72" r="3.5" fill="#111"/>
+<rect x="1106" y="64" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="72" r="3.5" fill="#111"/>
+<text x="584" y="96.6" text-anchor="start" class="">Kick</text>
+<text x="746" y="96.6" text-anchor="middle" class="m">10001000</text>
+<rect x="890" y="84" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="92" r="3.5" fill="#111"/>
+<circle cx="967" cy="92" r="3.5" fill="#111"/>
+<circle cx="1003" cy="92" r="3.5" fill="#111"/>
+<rect x="1034" y="84" width="10" height="16" fill="#111"/>
+<circle cx="1075" cy="92" r="3.5" fill="#111"/>
+<circle cx="1111" cy="92" r="3.5" fill="#111"/>
+<circle cx="1147" cy="92" r="3.5" fill="#111"/>
+<text x="584" y="116.6" text-anchor="start" class="">Drum</text>
+<text x="746" y="116.6" text-anchor="middle" class="m">00010000</text>
+<circle cx="895" cy="112" r="3.5" fill="#111"/>
+<circle cx="931" cy="112" r="3.5" fill="#111"/>
+<circle cx="967" cy="112" r="3.5" fill="#111"/>
+<rect x="998" y="104" width="10" height="16" fill="#111"/>
+<circle cx="1039" cy="112" r="3.5" fill="#111"/>
+<circle cx="1075" cy="112" r="3.5" fill="#111"/>
+<circle cx="1111" cy="112" r="3.5" fill="#111"/>
+<circle cx="1147" cy="112" r="3.5" fill="#111"/>
+<rect x="360" y="183" width="140" height="34" rx="17" class="pill"/>
+<text x="430" y="204.6" text-anchor="middle" class="w">Latin</text>
+<rect x="560" y="150" width="639" height="100" rx="14" class="box"/><rect x="848" y="155" width="346" height="90" rx="11" class="box"/><path d="M660 160V240" class="l"/>
+<text x="584" y="174.6" text-anchor="start" class="">Hi hat</text>
+<text x="746" y="174.6" text-anchor="middle" class="m">11011011</text>
+<rect x="890" y="162" width="10" height="16" fill="#111"/>
+<rect x="926" y="162" width="10" height="16" fill="#111"/>
+<circle cx="967" cy="170" r="3.5" fill="#111"/>
+<rect x="998" y="162" width="10" height="16" fill="#111"/>
+<rect x="1034" y="162" width="10" height="16" fill="#111"/>
+<circle cx="1075" cy="170" r="3.5" fill="#111"/>
+<rect x="1106" y="162" width="10" height="16" fill="#111"/>
+<rect x="1142" y="162" width="10" height="16" fill="#111"/>
+<text x="584" y="194.6" text-anchor="start" class="">Snare</text>
+<text x="746" y="194.6" text-anchor="middle" class="m">00100100</text>
+<circle cx="895" cy="190" r="3.5" fill="#111"/>
+<circle cx="931" cy="190" r="3.5" fill="#111"/>
+<rect x="962" y="182" width="10" height="16" fill="#111"/>
+<circle cx="1003" cy="190" r="3.5" fill="#111"/>
+<circle cx="1039" cy="190" r="3.5" fill="#111"/>
+<rect x="1070" y="182" width="10" height="16" fill="#111"/>
+<circle cx="1111" cy="190" r="3.5" fill="#111"/>
+<circle cx="1147" cy="190" r="3.5" fill="#111"/>
+<text x="584" y="214.6" text-anchor="start" class="">Kick</text>
+<text x="746" y="214.6" text-anchor="middle" class="m">10010100</text>
+<rect x="890" y="202" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="210" r="3.5" fill="#111"/>
+<circle cx="967" cy="210" r="3.5" fill="#111"/>
+<rect x="998" y="202" width="10" height="16" fill="#111"/>
+<circle cx="1039" cy="210" r="3.5" fill="#111"/>
+<rect x="1070" y="202" width="10" height="16" fill="#111"/>
+<circle cx="1111" cy="210" r="3.5" fill="#111"/>
+<circle cx="1147" cy="210" r="3.5" fill="#111"/>
+<text x="584" y="234.6" text-anchor="start" class="">Drum</text>
+<text x="746" y="234.6" text-anchor="middle" class="m">01001010</text>
+<circle cx="895" cy="230" r="3.5" fill="#111"/>
+<rect x="926" y="222" width="10" height="16" fill="#111"/>
+<circle cx="967" cy="230" r="3.5" fill="#111"/>
+<circle cx="1003" cy="230" r="3.5" fill="#111"/>
+<rect x="1034" y="222" width="10" height="16" fill="#111"/>
+<circle cx="1075" cy="230" r="3.5" fill="#111"/>
+<rect x="1106" y="222" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="230" r="3.5" fill="#111"/>
+<rect x="360" y="301" width="140" height="34" rx="17" class="pill"/>
+<text x="430" y="322.6" text-anchor="middle" class="w">Jazz</text>
+<rect x="560" y="268" width="639" height="100" rx="14" class="box"/><rect x="848" y="273" width="346" height="90" rx="11" class="box"/><path d="M660 278V358" class="l"/>
+<text x="584" y="292.6" text-anchor="start" class="">Hi hat</text>
+<text x="746" y="292.6" text-anchor="middle" class="m">10110110</text>
+<rect x="890" y="280" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="288" r="3.5" fill="#111"/>
+<rect x="962" y="280" width="10" height="16" fill="#111"/>
+<rect x="998" y="280" width="10" height="16" fill="#111"/>
+<circle cx="1039" cy="288" r="3.5" fill="#111"/>
+<rect x="1070" y="280" width="10" height="16" fill="#111"/>
+<rect x="1106" y="280" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="288" r="3.5" fill="#111"/>
+<text x="584" y="312.6" text-anchor="start" class="">Snare</text>
+<text x="746" y="312.6" text-anchor="middle" class="m">01000100</text>
+<circle cx="895" cy="308" r="3.5" fill="#111"/>
+<rect x="926" y="300" width="10" height="16" fill="#111"/>
+<circle cx="967" cy="308" r="3.5" fill="#111"/>
+<circle cx="1003" cy="308" r="3.5" fill="#111"/>
+<circle cx="1039" cy="308" r="3.5" fill="#111"/>
+<rect x="1070" y="300" width="10" height="16" fill="#111"/>
+<circle cx="1111" cy="308" r="3.5" fill="#111"/>
+<circle cx="1147" cy="308" r="3.5" fill="#111"/>
+<text x="584" y="332.6" text-anchor="start" class="">Kick</text>
+<text x="746" y="332.6" text-anchor="middle" class="m">10000100</text>
+<rect x="890" y="320" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="328" r="3.5" fill="#111"/>
+<circle cx="967" cy="328" r="3.5" fill="#111"/>
+<circle cx="1003" cy="328" r="3.5" fill="#111"/>
+<circle cx="1039" cy="328" r="3.5" fill="#111"/>
+<rect x="1070" y="320" width="10" height="16" fill="#111"/>
+<circle cx="1111" cy="328" r="3.5" fill="#111"/>
+<circle cx="1147" cy="328" r="3.5" fill="#111"/>
+<text x="584" y="352.6" text-anchor="start" class="">Drum</text>
+<text x="746" y="352.6" text-anchor="middle" class="m">00101001</text>
+<circle cx="895" cy="348" r="3.5" fill="#111"/>
+<circle cx="931" cy="348" r="3.5" fill="#111"/>
+<rect x="962" y="340" width="10" height="16" fill="#111"/>
+<circle cx="1003" cy="348" r="3.5" fill="#111"/>
+<rect x="1034" y="340" width="10" height="16" fill="#111"/>
+<circle cx="1075" cy="348" r="3.5" fill="#111"/>
+<circle cx="1111" cy="348" r="3.5" fill="#111"/>
+<rect x="1142" y="340" width="10" height="16" fill="#111"/>
+<rect x="360" y="419" width="140" height="34" rx="17" class="pill"/>
+<text x="430" y="440.6" text-anchor="middle" class="w">Rock</text>
+<rect x="560" y="386" width="639" height="100" rx="14" class="box"/><rect x="848" y="391" width="346" height="90" rx="11" class="box"/><path d="M660 396V476" class="l"/>
+<text x="584" y="410.6" text-anchor="start" class="">Hi hat</text>
+<text x="746" y="410.6" text-anchor="middle" class="m">11111111</text>
+<rect x="890" y="398" width="10" height="16" fill="#111"/>
+<rect x="926" y="398" width="10" height="16" fill="#111"/>
+<rect x="962" y="398" width="10" height="16" fill="#111"/>
+<rect x="998" y="398" width="10" height="16" fill="#111"/>
+<rect x="1034" y="398" width="10" height="16" fill="#111"/>
+<rect x="1070" y="398" width="10" height="16" fill="#111"/>
+<rect x="1106" y="398" width="10" height="16" fill="#111"/>
+<rect x="1142" y="398" width="10" height="16" fill="#111"/>
+<text x="584" y="430.6" text-anchor="start" class="">Snare</text>
+<text x="746" y="430.6" text-anchor="middle" class="m">00100010</text>
+<circle cx="895" cy="426" r="3.5" fill="#111"/>
+<circle cx="931" cy="426" r="3.5" fill="#111"/>
+<rect x="962" y="418" width="10" height="16" fill="#111"/>
+<circle cx="1003" cy="426" r="3.5" fill="#111"/>
+<circle cx="1039" cy="426" r="3.5" fill="#111"/>
+<circle cx="1075" cy="426" r="3.5" fill="#111"/>
+<rect x="1106" y="418" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="426" r="3.5" fill="#111"/>
+<text x="584" y="450.6" text-anchor="start" class="">Kick</text>
+<text x="746" y="450.6" text-anchor="middle" class="m">10011000</text>
+<rect x="890" y="438" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="446" r="3.5" fill="#111"/>
+<circle cx="967" cy="446" r="3.5" fill="#111"/>
+<rect x="998" y="438" width="10" height="16" fill="#111"/>
+<rect x="1034" y="438" width="10" height="16" fill="#111"/>
+<circle cx="1075" cy="446" r="3.5" fill="#111"/>
+<circle cx="1111" cy="446" r="3.5" fill="#111"/>
+<circle cx="1147" cy="446" r="3.5" fill="#111"/>
+<text x="584" y="470.6" text-anchor="start" class="">Drum</text>
+<text x="746" y="470.6" text-anchor="middle" class="m">00010010</text>
+<circle cx="895" cy="466" r="3.5" fill="#111"/>
+<circle cx="931" cy="466" r="3.5" fill="#111"/>
+<circle cx="967" cy="466" r="3.5" fill="#111"/>
+<rect x="998" y="458" width="10" height="16" fill="#111"/>
+<circle cx="1039" cy="466" r="3.5" fill="#111"/>
+<circle cx="1075" cy="466" r="3.5" fill="#111"/>
+<rect x="1106" y="458" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="466" r="3.5" fill="#111"/>
+<rect x="360" y="537" width="140" height="34" rx="17" class="pill"/>
+<text x="430" y="558.6" text-anchor="middle" class="w">Funk</text>
+<rect x="560" y="504" width="639" height="100" rx="14" class="box"/><rect x="848" y="509" width="346" height="90" rx="11" class="box"/><path d="M660 514V594" class="l"/>
+<text x="584" y="528.6" text-anchor="start" class="">Hi hat</text>
+<text x="746" y="528.6" text-anchor="middle" class="m">10110101</text>
+<rect x="890" y="516" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="524" r="3.5" fill="#111"/>
+<rect x="962" y="516" width="10" height="16" fill="#111"/>
+<rect x="998" y="516" width="10" height="16" fill="#111"/>
+<circle cx="1039" cy="524" r="3.5" fill="#111"/>
+<rect x="1070" y="516" width="10" height="16" fill="#111"/>
+<circle cx="1111" cy="524" r="3.5" fill="#111"/>
+<rect x="1142" y="516" width="10" height="16" fill="#111"/>
+<text x="584" y="548.6" text-anchor="start" class="">Snare</text>
+<text x="746" y="548.6" text-anchor="middle" class="m">00101010</text>
+<circle cx="895" cy="544" r="3.5" fill="#111"/>
+<circle cx="931" cy="544" r="3.5" fill="#111"/>
+<rect x="962" y="536" width="10" height="16" fill="#111"/>
+<circle cx="1003" cy="544" r="3.5" fill="#111"/>
+<rect x="1034" y="536" width="10" height="16" fill="#111"/>
+<circle cx="1075" cy="544" r="3.5" fill="#111"/>
+<rect x="1106" y="536" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="544" r="3.5" fill="#111"/>
+<text x="584" y="568.6" text-anchor="start" class="">Kick</text>
+<text x="746" y="568.6" text-anchor="middle" class="m">10100100</text>
+<rect x="890" y="556" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="564" r="3.5" fill="#111"/>
+<rect x="962" y="556" width="10" height="16" fill="#111"/>
+<circle cx="1003" cy="564" r="3.5" fill="#111"/>
+<circle cx="1039" cy="564" r="3.5" fill="#111"/>
+<rect x="1070" y="556" width="10" height="16" fill="#111"/>
+<circle cx="1111" cy="564" r="3.5" fill="#111"/>
+<circle cx="1147" cy="564" r="3.5" fill="#111"/>
+<text x="584" y="588.6" text-anchor="start" class="">Drum</text>
+<text x="746" y="588.6" text-anchor="middle" class="m">01010010</text>
+<circle cx="895" cy="584" r="3.5" fill="#111"/>
+<rect x="926" y="576" width="10" height="16" fill="#111"/>
+<circle cx="967" cy="584" r="3.5" fill="#111"/>
+<rect x="998" y="576" width="10" height="16" fill="#111"/>
+<circle cx="1039" cy="584" r="3.5" fill="#111"/>
+<circle cx="1075" cy="584" r="3.5" fill="#111"/>
+<rect x="1106" y="576" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="584" r="3.5" fill="#111"/>
+<rect x="360" y="655" width="140" height="34" rx="17" class="pill"/>
+<text x="430" y="676.6" text-anchor="middle" class="w">RnB</text>
+<rect x="560" y="622" width="639" height="100" rx="14" class="box"/><rect x="848" y="627" width="346" height="90" rx="11" class="box"/><path d="M660 632V712" class="l"/>
+<text x="584" y="646.6" text-anchor="start" class="">Hi hat</text>
+<text x="746" y="646.6" text-anchor="middle" class="m">10011001</text>
+<rect x="890" y="634" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="642" r="3.5" fill="#111"/>
+<circle cx="967" cy="642" r="3.5" fill="#111"/>
+<rect x="998" y="634" width="10" height="16" fill="#111"/>
+<rect x="1034" y="634" width="10" height="16" fill="#111"/>
+<circle cx="1075" cy="642" r="3.5" fill="#111"/>
+<circle cx="1111" cy="642" r="3.5" fill="#111"/>
+<rect x="1142" y="634" width="10" height="16" fill="#111"/>
+<text x="584" y="666.6" text-anchor="start" class="">Snare</text>
+<text x="746" y="666.6" text-anchor="middle" class="m">00100010</text>
+<circle cx="895" cy="662" r="3.5" fill="#111"/>
+<circle cx="931" cy="662" r="3.5" fill="#111"/>
+<rect x="962" y="654" width="10" height="16" fill="#111"/>
+<circle cx="1003" cy="662" r="3.5" fill="#111"/>
+<circle cx="1039" cy="662" r="3.5" fill="#111"/>
+<circle cx="1075" cy="662" r="3.5" fill="#111"/>
+<rect x="1106" y="654" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="662" r="3.5" fill="#111"/>
+<text x="584" y="686.6" text-anchor="start" class="">Kick</text>
+<text x="746" y="686.6" text-anchor="middle" class="m">10001010</text>
+<rect x="890" y="674" width="10" height="16" fill="#111"/>
+<circle cx="931" cy="682" r="3.5" fill="#111"/>
+<circle cx="967" cy="682" r="3.5" fill="#111"/>
+<circle cx="1003" cy="682" r="3.5" fill="#111"/>
+<rect x="1034" y="674" width="10" height="16" fill="#111"/>
+<circle cx="1075" cy="682" r="3.5" fill="#111"/>
+<rect x="1106" y="674" width="10" height="16" fill="#111"/>
+<circle cx="1147" cy="682" r="3.5" fill="#111"/>
+<text x="584" y="706.6" text-anchor="start" class="">Drum</text>
+<text x="746" y="706.6" text-anchor="middle" class="m">00100100</text>
+<circle cx="895" cy="702" r="3.5" fill="#111"/>
+<circle cx="931" cy="702" r="3.5" fill="#111"/>
+<rect x="962" y="694" width="10" height="16" fill="#111"/>
+<circle cx="1003" cy="702" r="3.5" fill="#111"/>
+<circle cx="1039" cy="702" r="3.5" fill="#111"/>
+<rect x="1070" y="694" width="10" height="16" fill="#111"/>
+<circle cx="1111" cy="702" r="3.5" fill="#111"/>
+<circle cx="1147" cy="702" r="3.5" fill="#111"/>
+</svg>

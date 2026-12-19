@@ -148,8 +148,8 @@ if (imgs.length > 0) {
         : textRaw ? `<p class="image-block-text">${textRaw}</p>` : '';
 
       return `
-        <div class="image-block image-block--full">
-          ${src ? `<div class="grid-img-wrap" data-src="${src}">
+        <div class="image-block image-block--full${img.border ? ' image-block--border' : ''}">
+          ${src ? `<div class="grid-img-wrap" data-src="${src}"${img.maxWidth ? ` style="max-width: ${img.maxWidth}px"` : ''}>
             <div class="grid-img-inner">
               ${img.controls ? player(src, title || p.title, img.poster) : media(src, `${title || p.title}`)}
 
@@ -175,7 +175,7 @@ if (imgs.length > 0) {
 
       return `
         <div class="image-block image-block--duo">
-          <div class="image-block-duo-photos">
+          <div class="image-block-duo-photos"${img.ratio ? ` style="--ratio: ${img.ratio}"` : ''}>
             ${images.map((imgData, j) => {
               const src = typeof imgData === 'string' ? imgData : imgData.src;
               const imgTitle = typeof imgData === 'object' ? (imgData.title || '') : '';

@@ -222,6 +222,7 @@ const projects = [
       },
       {
         layout: "duo",
+        ratio: "3 / 4", // crops both media to the same shape
         srcs: [
           "Image/Project_20/29_DH_Proj20_1.mp4",
           "Image/Project_20/29_DH_Proj20_2.mp4",
@@ -232,24 +233,25 @@ const projects = [
       {
         layout: "full",
         src: "Image/Project_20/30_DH_Proj20.mp4",
+        border: true, // black outline, the page has a white background
         title: "Control Page",
         text: "The Lattix page shows the robot in a 3D view next to the controls. It runs prepared demos on both towers or previews them in 3D, moves each joint, switches the magnets, starts the locomotion, and records poses to play or loop them as a motion. This recording was made in preview mode, without the real modules connected.",
       },
       {
         layout: "full",
-        src: "Image/Project_20/31_DH_Proj20.jpg",
+        src: "Image/Project_20/31_DH_Proj20.svg",
         title: "System Design",
         text: "The laptop is the master: it connects to all six modules over Bluetooth Low Energy and sends each one its target angle. Each module turns its servo toward the target and reads the feedback to check the pose. The electromagnet at the top of a tower picks up a passive module, moves it to a new position, and releases it. If the pick-up fails, the tower repeats the pose. Each tower gets 5V power through a wire chained from module to module.",
       },
       {
         layout: "full",
-        src: "Image/Project_20/18_DH_Proj20.jpg",
+        src: "Image/Project_20/18_DH_Proj20.svg",
         title: "Exploded Module",
         text: "Each module is split into an upper lattice shell that rotates and a lower lattice shell that stays fixed. The servo sits in the servo mount plate and turns the rotating plate through the servo horn coupler, while the round board with the XIAO ESP32-S3 sits in the lower half.",
       },
       {
         layout: "full",
-        src: "Image/Project_20/19_DH_Proj20.jpg",
+        src: "Image/Project_20/19_DH_Proj20.svg",
         title: "Lattice Faces",
         text: "The shell is assembled from flat lattice faces: open frame faces with slots for the snap tabs, and lattice faces with corner and center holes.",
       },
@@ -319,7 +321,7 @@ const projects = [
       },
       {
         layout: "full",
-        src: "Image/Project_17/08_DH_Proj17.jpg",
+        src: "Image/Project_17/08_DH_Proj17.svg",
         title: "Reference: Fire Spread Simulation",
         text: "As a reference for the fire spread layer, the CAWFE fire spread model driven by HRRR wind was rendered on a 20 km region of 3D terrain with relief exaggerated 1.5 times. The frames from January 7 to 9, 2025 show the heat flux at the fire front as the fire moves from Eaton Canyon down into the neighborhoods, and the burned area it leaves behind.",
       },
@@ -384,6 +386,7 @@ const projects = [
       },
       {
         layout: "duo",
+        ratio: "16 / 9", // crops both media to the same shape
         srcs: [
           "Image/Project_21/05_DH_Proj21.jpg",
           "Image/Project_21/06_DH_Proj21.jpg",
@@ -445,7 +448,7 @@ const projects = [
       },
       {
         layout: "full",
-        src: "Image/Project_13/03_DH_Proj13.jpg",
+        src: "Image/Project_13/03_DH_Proj13.svg",
         title: "System Architecture",
         text: "A request typed in plain language is first classified by task and domain. If a curated tool already exists in the Script Hub, it runs directly; chat and read requests act on the scene through Rhino MCP; new actions are clarified and planned step by step. For each step, KAINO senses the scene, generates a Python script, snapshots the model, runs the script locally, and verifies the result, rolling back and fixing it when needed. Reasoning and code generation run on a FastAPI and Strands agent gateway on AWS, powered by Claude on Amazon Bedrock.",
       },
@@ -476,7 +479,7 @@ const projects = [
       },
       {
         layout: "full",
-        src: "Image/Project_15/03_DH_Proj15.jpg",
+        src: "Image/Project_15/03_DH_Proj15.svg",
         title: "Modifier Stack",
         text: "Any Rhino object can carry its own stack of Grasshopper modifiers, saved in the .3dm file. Each .gh file follows a simple contract, with an Inputs group of sliders and toggles and an Outputs group that passes geometry on, so steps such as extrude, subdivide, and twist can be chained, reordered, and tuned from a panel. Results are cached per file and drawn live in the viewport, and can be applied into the original object or baked as a new one while the stack stays editable.",
       },
@@ -610,15 +613,15 @@ const projects = [
       },
       {
         layout: "full",
-        src: "Image/Project_12/08_DH_Proj12.jpg", 
+        src: "Image/Project_12/08_DH_Proj12.svg", 
         title: "How It Works",
         text: "Users arrange the figures on chosen materials, pull each chain to record a sample, and twist the knob to pick a genre. The AI classifies the samples by role and generates a tapping rhythm, which the figures then play back. The song can be replayed, or the recordings reset to start again.",
       },
-      { src: "Image/Project_12/07_DH_Proj12.jpg", 
+      {
+        layout: "full",
+        src: "Image/Project_12/07_DH_Proj12.svg", 
         title: "AI-Generated Rhythms",
-        text: "Six genre options, pop, Latin, jazz, rock, funk, and R&B, are each translated into a binary pattern for hi-hat, snare, kick, and drum, assigning every object a role in the beat.",   
-        reverse: true,
-        layout: "single"
+        text: "Six genre options, pop, Latin, jazz, rock, funk, and R&B, are each translated into a binary pattern for hi-hat, snare, kick, and drum, assigning every object a role in the beat.",
       },
       {
         layout: "full",
@@ -642,13 +645,16 @@ const projects = [
         text: "Figure prototypes evolved from plain printed shells into a compact form that hides the solenoid, microphone amplifier, and audio terminal inside a playful numbered body.",
       },
       {
-        layout: "duo",    
-        srcs: [
-          "Image/Project_12/09_DH_Proj12.jpg",
-          "Image/Project_12/10_DH_Proj12.jpg",
-        ],
-        title: "Technical Drawings",
-        text: "Exploded views of the main controller and the tapping figures detail each component, from the ESP32 board, rotary encoder, and chain handles to the solenoid housing and MAX4466 microphone amplifier.",
+        layout: "full",
+        src: "Image/Project_12/09_DH_Proj12.svg",
+        title: "Technical Drawing: Controller",
+        text: "The exploded view of the main controller details each component, from the ESP32 board and rotary encoder to the chain handles.",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_12/10_DH_Proj12.svg",
+        title: "Technical Drawing: Tapping Figure",
+        text: "The exploded view of the tapping figure shows the solenoid housing and the MAX4466 microphone amplifier inside the numbered body.",
       },
       {
         layout: "full",
@@ -885,9 +891,7 @@ const projects = [
         text: "This project translates performative urban analysis into tangible public action by using data on pedestrian movement, street capacity, and everyday use to directly inform community-led interventions. Rather than remaining abstract, analytical findings are tested on the ground through the Open Streets program, where excess roadway is temporarily reclaimed and activated as part of public community festivals." ,  
         layout: "full"
       },
-      { srcs: ["Image/Project_2/03_DH_Proj2.jpg",
-              "Image/Project_2/03_DH_Proj2.jpg",
-              "Image/Project_2/03_DH_Proj2.jpg"],
+      { src: "Image/Project_2/03_DH_Proj2.jpg",
         title: "Open Data and Mobility Knowledge",
         text: "The digital platform uses intuitive maps, visuals, and interactive tools to help residents and decision-makers explore street conditions, movement patterns, and opportunities. By simplifying complex data, it makes information clear, transparent, and actionable for public engagement.",   
         reverse: false,
@@ -975,6 +979,7 @@ const projects = [
           {
         layout: "full",
         src: "Image/Project_3/03_DH_Proj3.jpg",
+        maxWidth: 889, // native size, so the toolbar labels stay close to the description text
         title: "Plugin Capabilities",
         text: ["It also bridges the gap between urban analysis and design implementation. Analytical inputs such as density limits, circulation patterns, land-use allocation, and regulatory constraints can be directly translated into spatial configurations, allowing designers to test multiple development scenarios in real time. By integrating evaluation and design within a single workflow, the tool supports efficient iteration, helping planners quickly compare alternatives, assess performance, and refine proposals that respond to both planning regulations and urban design objectives."],
       },
@@ -1308,6 +1313,7 @@ const projects = [
       {
         layout: "full",
         src: "Image/Project_8/03_DH_Proj8.jpg",
+        maxWidth: 860, // brings the lettering down to the 13px diagram size
       },
       { src: "Image/Project_8/08_DH_Proj8.jpg", 
         title: "Housing Model Generation",
@@ -1341,7 +1347,8 @@ const projects = [
       },
             {
         layout: "full",
-        src: "Image/Project_8/05_DH_Proj8.mp4",
+        src: "Image/Project_8/05_DH_Proj8_2.mp4",
+        maxWidth: 906, // half of the 1812px file, so it stays sharp
       //   title: "Design Improvement Plan",
       //   text: ["The design improvement strategy examines the balance between maintained units and saleable area, identifying opportunities to reorganize the residential program without sacrificing overall yield. Through iterative design testing, unit configurations are refined to maximize saleable keys while preserving the quality, exclusivity, and lifestyle amenities that define Ramhan Island's luxury offering."],
        },
@@ -1471,13 +1478,13 @@ const projects = [
       },
        {
         layout: "full",
-        src: "Image/Project_9/06_DH_Proj9.jpg",
+        src: "Image/Project_9/06_DH_Proj9.svg",
         // title: "Mock Up Construction",
         // text: ["Using salvaged materials from the surrounding area, a 28 sqm mock-up house was built to demonstrate repair methods, helping residents understand the process successfully."],
       },
              {
         layout: "full",
-        src: "Image/Project_9/05_DH_Proj9.jpg",
+        src: "Image/Project_9/05_DH_Proj9.svg",
         title: "Design Improvement Plan",
         text: ["The design improvement strategy examines the balance between maintained units and saleable area, identifying opportunities to reorganize the residential program without sacrificing overall yield. Through iterative design testing, unit configurations are refined to maximize saleable keys while preserving the quality, exclusivity, and lifestyle amenities that define Ramhan Island's luxury offering."],
       },
@@ -1513,9 +1520,9 @@ const projects = [
       },
       {
         layout: "full",
-        src: "Image/Project_9/03_DH_Proj9.jpg",
+        src: "Image/Project_9/03_DH_Proj9.svg",
       },
-      { src: "Image/Project_9/04_DH_Proj9.png", 
+      { src: "Image/Project_9/04_DH_Proj9.svg", 
         title: "Economical Improvement Plan and Execution",
         text: "The economical improvement strategy focuses on maximizing saleable area without compromising the quality of amenities or the resort experience. Through iterative computational analysis, the plan redistributes programmatic elements to reduce inefficiencies, consolidate shared infrastructure, and unlock additional developable area — all while preserving the signature character and consumer expectations central to Lulu Island's luxury positioning.",   
         reverse: true,

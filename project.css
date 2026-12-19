@@ -114,3 +114,15 @@ body { --detail-width: 1200px; }
 
 
 @media (max-width: 600px) { .project-cover { position: static; } }
+
+/* Duo blocks with a ratio: both media share one shape, whatever their source size. */
+.image-block-duo-photos[style*="--ratio"] :is(img, video) { aspect-ratio: var(--ratio); object-fit: cover; }
+/* SVG diagrams are drawn at their column width (1200px full) with 13px labels (same as .detail-metadata).
+   On small screens they scroll sideways instead of shrinking, so labels stay that size. */
+@media (max-width: 1000px) {
+  .grid-img-inner:has(> img[src$=".svg"]) { overflow-x: auto; }
+  .grid-img-inner > img[src$=".svg"] { width: auto; max-width: none; }
+}
+
+/* Outline for white screenshots and recordings (border: true on a full block). */
+.image-block--border .grid-img-inner > :is(img, video) { box-sizing: border-box; border: 1px solid #000; }

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<!-- Drawn at the 1200px detail-page width: 13px text here equals the project metadata on the page, one step below the 15px description. -->
+<style>text{font-family:'Neue Montreal','PP Neue Montreal','Helvetica Neue',Helvetica,Arial,system-ui,sans-serif;font-size:13px;fill:#111}.b{font-weight:600}.w{fill:#fff}.g{fill:#767676}.n{font-size:12px}.m{letter-spacing:3px}.box{fill:#fff;stroke:#555;stroke-width:1.2}.pill{fill:#555}.frame{fill:none;stroke:#bbb;stroke-width:1.2;stroke-dasharray:3 4}.l{fill:none;stroke:#555;stroke-width:1.5}.d{stroke-dasharray:6 5}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1 8.5 5 2 9" fill="none" stroke="#555" stroke-width="1.5"/></marker></defs>
+<rect y="0" width="1200" height="650" fill="#fff"/>
+<rect x="37" y="71" width="170" height="88" rx="12" class="box"/>
+<text x="122" y="111.1" text-anchor="middle" class="">Send a command</text>
+<text x="122" y="128.1" text-anchor="middle" class="">from the laptop</text>
+<circle cx="37" cy="71" r="11.5" fill="#111"/>
+<text x="37" y="75.6" text-anchor="middle" class="b w n">1</text>
+<rect x="444" y="71" width="170" height="88" rx="12" class="box"/>
+<text x="529" y="111.1" text-anchor="middle" class="">Modules get</text>
+<text x="529" y="128.1" text-anchor="middle" class="">the target angle</text>
+<circle cx="444" cy="71" r="11.5" fill="#111"/>
+<text x="444" y="75.6" text-anchor="middle" class="b w n">2</text>
+<rect x="851" y="71" width="170" height="88" rx="12" class="box"/>
+<text x="936" y="102.6" text-anchor="middle" class="">Servos turn the</text>
+<text x="936" y="119.6" text-anchor="middle" class="">joints and read</text>
+<text x="936" y="136.6" text-anchor="middle" class="">their feedback</text>
+<circle cx="851" cy="71" r="11.5" fill="#111"/>
+<text x="851" y="75.6" text-anchor="middle" class="b w n">3</text>
+<rect x="851" y="371" width="170" height="88" rx="12" class="box"/>
+<text x="936" y="402.6" text-anchor="middle" class="">Magnet on, pick</text>
+<text x="936" y="419.6" text-anchor="middle" class="">up the passive</text>
+<text x="936" y="436.6" text-anchor="middle" class="">module</text>
+<circle cx="851" cy="371" r="11.5" fill="#111"/>
+<text x="851" y="375.6" text-anchor="middle" class="b w n">4</text>
+<rect x="444" y="371" width="170" height="88" rx="12" class="box"/>
+<text x="529" y="411.1" text-anchor="middle" class="">Carry it to</text>
+<text x="529" y="428.1" text-anchor="middle" class="">a new position</text>
+<circle cx="444" cy="371" r="11.5" fill="#111"/>
+<text x="444" y="375.6" text-anchor="middle" class="b w n">5</text>
+<rect x="37" y="371" width="170" height="88" rx="12" class="box"/>
+<text x="122" y="402.6" text-anchor="middle" class="">Magnet off,</text>
+<text x="122" y="419.6" text-anchor="middle" class="">the tower</text>
+<text x="122" y="436.6" text-anchor="middle" class="">returns home</text>
+<circle cx="37" cy="371" r="11.5" fill="#111"/>
+<text x="37" y="375.6" text-anchor="middle" class="b w n">6</text>
+<text x="122" y="28.1" text-anchor="middle" class="b ">Laptop</text>
+<text x="122" y="45.1" text-anchor="middle" class="b ">(master)</text>
+<text x="529" y="28.1" text-anchor="middle" class="b ">Six XIAO ESP32S3</text>
+<text x="529" y="45.1" text-anchor="middle" class="b ">(MicroPython)</text>
+<text x="936" y="28.1" text-anchor="middle" class="b ">FT1117M Servos</text>
+<text x="936" y="45.1" text-anchor="middle" class="b ">(one per module)</text>
+<text x="122" y="490.1" text-anchor="middle" class="b ">Tower A or B</text>
+<text x="122" y="507.1" text-anchor="middle" class="b ">(3 modules each)</text>
+<text x="529" y="490.1" text-anchor="middle" class="b ">Passive Module</text>
+<text x="529" y="507.1" text-anchor="middle" class="b ">(steel disc)</text>
+<text x="936" y="490.1" text-anchor="middle" class="b ">Top Module</text>
+<text x="936" y="507.1" text-anchor="middle" class="b ">(electromagnet)</text>
+<path d="M214 115H437" class="l" marker-end="url(#a)"/>
+<path d="M621 115H844" class="l" marker-end="url(#a)"/>
+<path d="M844 415H621" class="l" marker-end="url(#a)"/>
+<path d="M437 415H214" class="l" marker-end="url(#a)"/>
+<path d="M122 364V166" class="l" marker-end="url(#a)"/>
+<path d="M936 166V364" class="l" marker-end="url(#a)"/>
+<path d="M1028 415C1080 415 1105 375 1105 298" class="l d"/>
+<path d="M1105 232C1105 155 1080 115 1028 115" class="l d" marker-end="url(#a)"/>
+<rect x="255" y="98" width="140" height="34" rx="17" class="pill"/>
+<text x="325" y="119.6" text-anchor="middle" class="w">Bluetooth</text>
+<rect x="662" y="98" width="140" height="34" rx="17" class="pill"/>
+<text x="732" y="119.6" text-anchor="middle" class="w">Ramp</text>
+<rect x="662" y="398" width="140" height="34" rx="17" class="pill"/>
+<text x="732" y="419.6" text-anchor="middle" class="w">Lift</text>
+<rect x="255" y="398" width="140" height="34" rx="17" class="pill"/>
+<text x="325" y="419.6" text-anchor="middle" class="w">Release</text>
+<rect x="47" y="248" width="150" height="34" rx="17" class="pill"/>
+<text x="122" y="269.6" text-anchor="middle" class="w">Next command</text>
+<rect x="866" y="248" width="140" height="34" rx="17" class="pill"/>
+<text x="936" y="269.6" text-anchor="middle" class="w">Pose reached</text>
+<rect x="1050" y="239" width="110" height="52" rx="17" class="pill"/>
+<text x="1105" y="261.1" text-anchor="middle" class="w">Retry</text>
+<text x="1105" y="278.1" text-anchor="middle" class="w">pick-up</text>
+<text x="600" y="569.6" text-anchor="middle" class="b ">5V power for both towers</text>
+<rect x="82" y="592" width="108" height="40" rx="12" class="box"/>
+<text x="136" y="616.6" text-anchor="middle" class="">Module A3</text>
+<rect x="234" y="592" width="108" height="40" rx="12" class="box"/>
+<text x="288" y="616.6" text-anchor="middle" class="">Module A2</text>
+<rect x="386" y="592" width="108" height="40" rx="12" class="box"/>
+<text x="440" y="616.6" text-anchor="middle" class="">Module A1</text>
+<rect x="706" y="592" width="108" height="40" rx="12" class="box"/>
+<text x="760" y="616.6" text-anchor="middle" class="">Module B1</text>
+<rect x="858" y="592" width="108" height="40" rx="12" class="box"/>
+<text x="912" y="616.6" text-anchor="middle" class="">Module B2</text>
+<rect x="1010" y="592" width="108" height="40" rx="12" class="box"/>
+<text x="1064" y="616.6" text-anchor="middle" class="">Module B3</text>
+<path d="M546 612H498" class="l" marker-end="url(#a)"/>
+<path d="M386 612H346" class="l" marker-end="url(#a)"/>
+<path d="M234 612H194" class="l" marker-end="url(#a)"/>
+<path d="M654 612H702" class="l" marker-end="url(#a)"/>
+<path d="M814 612H854" class="l" marker-end="url(#a)"/>
+<path d="M966 612H1006" class="l" marker-end="url(#a)"/>
+<rect x="546" y="595" width="108" height="34" rx="17" class="pill"/>
+<text x="600" y="616.6" text-anchor="middle" class="w">5V PSU</text>
+</svg>
