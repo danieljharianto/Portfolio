@@ -11,6 +11,7 @@ const projects = [
     year: "2021",
     medium: "Computational Design",
     image: "Image/Project_6/01_DH_Proj6.jpg",
+    thumb: "Image/Thumb/13.webp", // index page tile
     // video: "https://www.youtube.com/embed/QVvZqij31Ns",
     location: "Demak, Indonesia",
     status: "Completed",
@@ -99,6 +100,7 @@ const projects = [
       label: "Published Media"  
     },
     image: "Image/Project_4/13_DH_Proj4.jpg",
+    thumb: "Image/Thumb/10.webp", // index page tile
     video: "https://www.youtube.com/embed/QVvZqij31Ns?autoplay=1&mute=1",
     location: "Semarang, Indonesia",
     status: "Completed",
@@ -184,6 +186,7 @@ const projects = [
     year: "2026",
     medium: "Modular Robotics / Digital Fabrication",
     image: "Image/Project_20/23_DH_Proj20.jpg",
+    thumb: "Image/Thumb/22.webp", // index page tile
     location: "Cambridge, MA",
     status: "Completed",
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
@@ -295,7 +298,7 @@ const projects = [
     year: "2026",
     medium: "Research / Data Visualization",
     image: "Image/Project_17/04_DH_Proj17.jpg",
-    thumb: "Image/Project_17/05_DH_Proj17.jpg", // index page cover
+    thumb: "Image/Thumb/19.webp", // index page tile
     video: "https://www.youtube.com/embed/f9mjq2OnJJ4?autoplay=1&mute=1",
     location: "Pasadena, CA",
     status: "Ongoing",
@@ -339,7 +342,7 @@ const projects = [
     year: "2026",
     medium: "Interface Design / Exercise",
     image: "Image/Project_22/01_DH_Proj22.jpg",
-    thumb: "Image/Project_22/02_DH_Proj22.jpg", // index page cover
+    thumb: "Image/Thumb/24.webp", // index page tile
     location: "Pasadena, CA",
     status: "Exercise",
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
@@ -359,6 +362,7 @@ const projects = [
     year: "2026",
     medium: "Computational Design / Digital Fabrication",
     image: "Image/Project_21/01_DH_Proj21.jpg",
+    thumb: "Image/Thumb/23.webp", // index page tile
     location: "Cambridge, MA",
     status: "Completed",
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
@@ -435,6 +439,7 @@ const projects = [
     year: "2026",
     medium: "Software / AI Agent",
     image: "Image/Project_13/01_DH_Proj13.jpg",
+    thumb: "Image/Thumb/01.webp", // index page tile
     // video: "https://www.youtube.com/embed/3DzUXXrBslM?autoplay=1&mute=1",
     location: "New York, NY",
     status: "Completed",
@@ -466,6 +471,7 @@ const projects = [
     year: "2026",
     medium: "Software / Plugin",
     image: "Image/Project_15/01_DH_Proj15.jpg",
+    thumb: "Image/Thumb/02.webp", // index page tile
     // video: "https://www.youtube.com/embed/3DzUXXrBslM?autoplay=1&mute=1",
     location: "New York, NY",
     status: "Completed",
@@ -497,6 +503,7 @@ const projects = [
     year: "2026",
     medium: "Industrial Design / Game",
     image: "Image/Project_10/01_DH_Proj10.jpg", 
+    thumb: "Image/Thumb/03.webp", // index page tile
     video: "https://www.youtube.com/embed/3DzUXXrBslM?autoplay=1&mute=1",
     location: "Cambridge, MA",
     status: "Completed",
@@ -594,6 +601,7 @@ const projects = [
     year: "2026",
     medium: "Sound Design / AI Instrument",
     image: "Image/Project_12/01_DH_Proj12.jpg",
+    thumb: "Image/Thumb/04.webp", // index page tile
     // video: "https://www.youtube.com/embed/3DzUXXrBslM?autoplay=1&mute=1",
     location: "Cambridge, MA",
     status: "Ongoing",
@@ -685,6 +693,7 @@ const projects = [
     year: "2026",
     medium: "Drawing / Research",
     image: "Image/Project_16/01_DH_Proj16.jpg",
+    thumb: "Image/Thumb/05.webp", // index page tile
     // video: "https://www.youtube.com/embed/kDRsn2oVqQE?autoplay=1&mute=1",
     location: "Singapore",
     status: "Completed",
@@ -717,6 +726,7 @@ const projects = [
     year: "2025",
     medium: "Drawing / Research",
     image: "Image/Project_1/07_DH_Proj1.jpg",
+    thumb: "Image/Thumb/06.webp", // index page tile
     video: "https://www.youtube.com/embed/kDRsn2oVqQE?autoplay=1&mute=1",
     location: "West Borneo, Indonesia",
     status: "Completed",
@@ -788,6 +798,7 @@ const projects = [
     year: "2026",
     medium: "Finalist Proposal",
     image: "Image/Project_11/01_DH_Proj11.jpg", 
+    thumb: "Image/Thumb/07.webp", // index page tile
     // video: "https://www.youtube.com/embed/3DzUXXrBslM?autoplay=1&mute=1",
     location: "Austin, TX",
     status: "Completed",
@@ -871,6 +882,7 @@ const projects = [
     year: "2025",
     medium: "Web Application",
     image: "Image/Project_2/01_DH_Proj2.jpg",
+    thumb: "Image/Thumb/08.webp", // index page tile
     prototype: {
       url: "https://sbx-atlas-map.vercel.app/",
       label: "Map Platform"  
@@ -931,7 +943,7 @@ const projects = [
       // },
       {
         layout: "full",
-        src: "Image/Project_2/10_DH_Proj2.mp4",
+        src: "Image/Project_2/10_DH_Proj2_2.mp4",
         // title: "Full Width View",
         // text: ["Description that sits below the full-width image."],
       },
@@ -955,6 +967,7 @@ const projects = [
     year: "2024",
     medium: "Software / Plugin",
     image: "Image/Project_3/01_DH_Proj3.jpg",
+    thumb: "Image/Thumb/09.webp", // index page tile
     prototype: {
       url: "https://danieljharianto.github.io/OrangoplanDocs/",
       label: "Plugin Documentation"  
@@ -1009,6 +1022,7 @@ const projects = [
     year: "2022",
     medium: "Computational Design",
     image: "Image/Project_7/07_DH_Proj7.jpg",
+    thumb: "Image/Thumb/11.webp", // index page tile
     prototype: {
       url: "https://www.youtube.com/watch?v=8WiPsEliVn8",
       label: "Press Release"  
@@ -1097,6 +1111,7 @@ const projects = [
     year: "2023",
     medium: "Computational Design",
     image: "Image/Project_5/01_DH_Proj5.jpg",
+    thumb: "Image/Thumb/12.webp", // index page tile
     location: "Jakarta, Indonesia",
     status: "Completed",
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",
@@ -1160,6 +1175,7 @@ const projects = [
     year: "2024",
     medium: "GIS Analysis and Computational Design",
     image: "Image/Project_14/01_DH_Proj14.jpg",
+    thumb: "Image/Thumb/14.webp", // index page tile
         prototype: {
       url: "  https://www.youtube.com/watch?v=Er7n4QQMIcw",
       label: "Press Released"  
@@ -1230,6 +1246,7 @@ const projects = [
     year: "2019",
     medium: "Disaster Shelter Design",
     image: "Image/Project_18/01_DH_Proj18.jpg",
+    thumb: "Image/Thumb/20.webp", // index page tile
     location: "Yogyakarta, Indonesia",
     status: "Completed",
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
@@ -1300,6 +1317,7 @@ const projects = [
     },
     medium: "Computational Design",
     image: "Image/Project_8/01_DH_Proj8.jpg",
+    thumb: "Image/Thumb/15.webp", // index page tile
     location: "Jakarta, Indonesia",
     status: "Completed",
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",
@@ -1348,13 +1366,12 @@ const projects = [
             {
         layout: "full",
         src: "Image/Project_8/05_DH_Proj8_2.mp4",
-        maxWidth: 906, // half of the 1812px file, so it stays sharp
       //   title: "Design Improvement Plan",
       //   text: ["The design improvement strategy examines the balance between maintained units and saleable area, identifying opportunities to reorganize the residential program without sacrificing overall yield. Through iterative design testing, unit configurations are refined to maximize saleable keys while preserving the quality, exclusivity, and lifestyle amenities that define Ramhan Island's luxury offering."],
        },
        {
         layout: "full",
-        src: "Image/Project_8/02_DH_Proj8.jpg",
+        src: "Image/Project_8/02_DH_Proj8_2.jpg",
         // title: "Mock Up Construction",
         // text: ["Using salvaged materials from the surrounding area, a 28 sqm mock-up house was built to demonstrate repair methods, helping residents understand the process successfully."],
       },
@@ -1382,6 +1399,7 @@ const projects = [
     year: "2025",
     medium: "Master Plan",
     image: "Image/Project_19/01_DH_Proj19.jpg",
+    thumb: "Image/Thumb/21.webp", // index page tile
     location: "North Sulawesi, Indonesia",
     status: "Completed",
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
@@ -1424,6 +1442,7 @@ const projects = [
     year: "2023",
     medium: "Computational Design",
     image: "Image/Project_9/11_DH_Proj9.jpg",
+    thumb: "Image/Thumb/16.webp", // index page tile
     location: "Saudi Arabia",
     status: "On Progress",
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",
@@ -1466,6 +1485,7 @@ const projects = [
     year: "2023",
     medium: "Computational Design",
     image: "Image/Project_9/01_DH_Proj9.jpg",
+    thumb: "Image/Thumb/17.webp", // index page tile
     location: "Abu Dhabi, UAE",
     status: "On Progress",
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",
@@ -1508,6 +1528,7 @@ const projects = [
     year: "2023",
     medium: "Computational Design",
     image: "Image/Project_9/12_DH_Proj9.jpg",
+    thumb: "Image/Thumb/18.webp", // index page tile
     location: "Abu Dhabi, UAE",
     status: "On Progress",
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",

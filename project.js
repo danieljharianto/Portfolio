@@ -35,6 +35,10 @@ if (p.video) {
   cover.innerHTML = `<div class="project-cover-video"><iframe src="${p.video}" title="${p.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
 } else if (p.image) {
   const image = document.createElement('img');
+  // Sharp copies in two widths; without them (a new project) the original image is used.
+  image.addEventListener('error', () => { image.removeAttribute('srcset'); }, { once: true });
+  image.sizes = '100vw';
+  image.srcset = `Image/Cover/${p.id}_1440.webp 1440w, Image/Cover/${p.id}.webp 2880w`;
   image.src = p.image;
   image.alt = p.title;
   image.fetchPriority = 'high';

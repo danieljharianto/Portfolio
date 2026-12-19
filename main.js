@@ -42,6 +42,10 @@ const cards = projects.map((project, index) => {
   const src = project.thumb || project.image;
   if (src) {
     const img = element('img', 'project-img');
+    if (project.thumb) {
+      img.sizes = '(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 390px';
+      img.srcset = `${project.thumb.replace('.webp', '_640.webp')} 640w, ${project.thumb} 1200w`;
+    }
     img.src = src;
     img.alt = ''; // The caption names this link.
     img.loading = index < 3 ? 'eager' : 'lazy';
@@ -146,6 +150,10 @@ if (heroContainer) {
     link.href = `project.html?id=${encodeURIComponent(project.id)}`;
     link.setAttribute('aria-label', `View ${project.title}`);
     const img = element('img', '');
+    // Sharp copies in two widths; without them (a new project) the original image is used.
+    img.addEventListener('error', () => { img.removeAttribute('srcset'); }, { once: true });
+    img.sizes = '100vw';
+    img.srcset = `Image/Cover/${project.id}_1440.webp 1440w, Image/Cover/${project.id}.webp 2880w`;
     img.src = project.image;
     img.alt = project.title;
     img.decoding = 'async';

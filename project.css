@@ -125,4 +125,6 @@ body { --detail-width: 1200px; }
 }
 
 /* Outline for white screenshots and recordings (border: true on a full block). */
-.image-block--border .grid-img-inner > :is(img, video) { box-sizing: border-box; border: 1px solid #000; }
+/* Drawn on top of the media, so the line never fades on one side when the width is a fraction of a pixel. */
+.image-block--border .grid-img-inner { position: relative; }
+.image-block--border .grid-img-inner::after { content: ""; position: absolute; inset: 0; border: 1px solid #000; pointer-events: none; }
