@@ -18,6 +18,7 @@
 .prototype-tags { margin-top: 4px; line-height: 1.4; }
 .tag + .tag::before { content: ', '; }
 .project-cover img, .grid-img-inner img, .grid-img-inner video { display: block; width: 100%; height: auto; }
+.grid-img-inner video { aspect-ratio: auto 16 / 9; }
 .grid-img-inner video:not(.has-controls) { pointer-events: none; }
 .grid-img-inner video:not(.has-controls)::-webkit-media-controls { display: none !important; }
 .project-cover-video { aspect-ratio: 16 / 9; }
@@ -128,3 +129,27 @@ body { --detail-width: 1200px; }
 /* Drawn on top of the media, so the line never fades on one side when the width is a fraction of a pixel. */
 .image-block--border .grid-img-inner { position: relative; }
 .image-block--border .grid-img-inner::after { content: ""; position: absolute; inset: 0; border: 1px solid #000; pointer-events: none; }
+
+/* Previous / next project at the bottom of every detail page. */
+.project-pager { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); max-width: var(--detail-width); margin: 0 auto 48px; padding-top: 24px; border-top: 1px solid var(--line); }
+.pager-link { display: flex; flex-direction: column; gap: 6px; }
+.pager-next { align-items: flex-end; text-align: right; }
+.pager-label { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+.pager-next .icon { transform: scaleX(-1); }
+.pager-title { font-size: 15px; font-weight: 600; line-height: 1.3; }
+.pager-link:hover .pager-label { color: inherit; }
+.pager-link:hover .pager-title { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Phones: one column everywhere, picture first and its text below. */
+@media (max-width: 600px) {
+  .image-block:not(.image-block--full):not(.image-block--duo):not(.image-block--feature) { grid-template-columns: minmax(0, 1fr); }
+  .image-block .image-block-photos { order: 0; }
+  .image-block .image-block-desc { order: 1; }
+  .image-block { gap: 14px; padding-top: 20px; }
+  .image-block-duo-photos { gap: 24px; }
+  /* Wide diagrams scroll out to both screen edges, so it is clear that they continue. */
+  .image-block:not(.image-block--border) .grid-img-inner.is-scrollable { margin-inline: calc(var(--page-margin-x) * -1); padding-inline: var(--page-margin-x); }
+}
+.grid-img-inner.is-scrollable { -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+.scroll-hint { display: flex; align-items: center; gap: 6px; margin: 10px 0 0; font-size: 13px; line-height: 1.3; color: rgba(0, 0, 0, .6); }
+.scroll-hint .icon { transform: scaleX(-1); }

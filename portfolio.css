@@ -229,3 +229,19 @@ body { --logo-width: 320px; }
 }
 /* Inner pages share the homepage header, which already ends with the tagline; the nav row below it stays short. */
 .detail-toolbar, .about-toolbar { min-height: 0; padding-bottom: 20px; }
+
+/* Phones: the header lines up with the page content. */
+@media (max-width: 600px) {
+  .site-header { padding-inline: var(--page-margin-x); }
+}
+/* Touch screens: links and buttons keep their look but get a finger-sized tap area. */
+@media (hover: none) {
+  .project-year { font-size: 12px; }
+  .filters { gap: 20px 22px; }
+  .filters button, .about-tab, .detail-toolbar a, .about-toolbar a, .site-name a, .hero-dot { position: relative; }
+  .filters button::after, .about-tab::after, .detail-toolbar a::after, .about-toolbar a::after, .site-name a::after { content: ""; position: absolute; inset: -10px; }
+  .hero-dots { gap: 18px; padding: 8px 14px; }
+  .hero-dot::after { content: ""; position: absolute; inset: -15px -9px; }
+  .footer-links { gap: 0 22px; }
+  .footer-links a { padding: 12px 0; }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112">
+<!-- First figure measured from the line colours of the PLOS maps in the TODPOD Urban Network Priorities report, page 17. Second figure: report page 21. -->
+<style>text{font-family:'Neue Montreal','PP Neue Montreal','Helvetica Neue',Helvetica,Arial,system-ui,sans-serif;font-size:13px;fill:#111}.b{font-weight:600}.g{fill:#767676}</style>
+<rect width="1200" height="112" fill="#fff"/>
+<text x="-3" y="50" style="font-size:64px;font-weight:700;letter-spacing:-2px">+31%</text>
+<text x="0" y="84" class="b">More comfortable footpaths</text>
+<text x="0" y="104" class="g">Growth in footpath length rated PLOS A to C</text>
+<text x="609" y="50" style="font-size:64px;font-weight:700;letter-spacing:-2px">2,000</text>
+<text x="612" y="84" class="b">Pedestrian trips per day</text>
+<text x="612" y="104" class="g">On the new elevated walkway to Klender Station</text>
+</svg>

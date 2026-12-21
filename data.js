@@ -124,7 +124,7 @@ const projects = [
         reverse: false,
         layout: "single"
       },
-      { src: "Image/Project_4/09_DH_Proj4.jpg", 
+      { src: "Image/Project_4/09_DH_Proj4_2.jpg", 
         title: "Algorithm Approach",
         text: "The fish-smoking compound design empowers residents by optimizing neighborhood-sourced materials, processed computationally using the marching cubes algorithm. Materials are sorted, matched to building components, and quantified, improving efficiency while accurately estimating construction costs." ,  
         reverse: true,
@@ -132,7 +132,17 @@ const projects = [
       },
       {
         layout: "full",
-        src: "Image/Project_4/08_DH_Proj4.mp4",
+        src: "Image/Project_4/15_DH_Proj4.svg",
+        title: "Marching Cubes Method",
+        text: "The building volume is divided into cells. Each cell is read by its eight corners, matched to one of seven patterns, and paired with a component from the library of reused materials. Counting the components gives the material needed for each building.",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_4/14_DH_Proj4.svg",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_4/08_DH_Proj4_2.mp4",
         // title: "Full Width View",
         // text: ["Description that sits below the full-width image."],
       },
@@ -299,7 +309,7 @@ const projects = [
     medium: "Research / Data Visualization",
     image: "Image/Project_17/04_DH_Proj17.jpg",
     thumb: "Image/Thumb/19.webp", // index page tile
-    video: "https://www.youtube.com/embed/f9mjq2OnJJ4?autoplay=1&mute=1",
+    video: "https://www.youtube.com/embed/kbtnHkgF9HY?autoplay=1&mute=1",
     location: "Pasadena, CA",
     status: "Ongoing",
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
@@ -324,9 +334,21 @@ const projects = [
       },
       {
         layout: "full",
+        src: "Image/Project_17/09_DH_Proj17.svg",
+        title: "Fire Spread Formula",
+        text: "The fire spread layer follows the wildland fire module of CAWFE (Coen 2013), simplified to run in the browser. HRRR wind is brought down to fuel height and sets how fast the front moves, the wind direction and terrain slope shape it, and each cell then releases heat as its chaparral burns down. The wind drives the fire, but the fire does not change the wind as it does in the full model, and the spread is kept inside the mapped fire perimeter.",
+      },
+      {
+        layout: "full",
         src: "Image/Project_17/08_DH_Proj17.svg",
         title: "Reference: Fire Spread Simulation",
-        text: "As a reference for the fire spread layer, the CAWFE fire spread model driven by HRRR wind was rendered on a 20 km region of 3D terrain with relief exaggerated 1.5 times. The frames from January 7 to 9, 2025 show the heat flux at the fire front as the fire moves from Eaton Canyon down into the neighborhoods, and the burned area it leaves behind.",
+        text: "Six moments from the fire spread simulation, driven by HRRR wind on 3D terrain with relief exaggerated 1.5 times. The fire starts in Eaton Canyon on the evening of January 7, runs along the foothills in strong northeast wind, and reaches central Altadena around 1 am, when the GOES satellite measured its highest fire power. Half of the final area is burned by 5 am, growth peaks near 8 am as the fire climbs the mountains, and the full extent is reached by the end of January 8. Times and areas between ignition and the mapped perimeter are model results.",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_17/10_DH_Proj17.svg",
+        title: "Reference: Smoke Simulation",
+        text: "Six moments from the smoke simulation on January 8 over a 3 km square of Altadena. Smoke rises from the cells burning in the fire spread model and is carried by HRRR wind as a Gaussian plume. Strong northeast wind keeps it low over the blocks through the night, with the most smoke at 5 am. At 6 am the fire burns fastest but the strongest wind thins the smoke, and when the wind drops at 9 am the last of it rises instead. Volumes are model estimates for vegetation smoke in the lowest 700 m, burning buildings are not included, and the fine swirls are illustrative.",
       },
     ],
     },
@@ -384,7 +406,7 @@ const projects = [
       },
       {
         layout: "full",
-        src: "Image/Project_21/04_DH_Proj21.mp4",
+        src: "Image/Project_21/04_DH_Proj21_2.mp4",
         title: "Matching Algorithm",
         text: "A Python script in Grasshopper places the scanned branches with the Hungarian algorithm, which pairs each item in one set with exactly one item in another so that the total cost of all pairs is as low as possible. Each scanned fork is matched to a node of the target network, and the cost of each pair is the total angle difference between the fork's three arms and the node's three edges after the best rotation.",
       },
@@ -447,15 +469,21 @@ const projects = [
     images: [
       {
         layout: "full",
-        src: "Image/Project_13/02_DH_Proj13.mp4",
+        src: "Image/Project_13/02_DH_Proj13_3.mp4",
         title: "From Prompt to Geometry",
-        text: "A designer types \"Create mullions on this wall\" and KAINO reads the selected geometry, proposes a mullion system, and builds it directly in the Rhino model, turning a plain-language request into editable design elements without manual scripting.",
+        text: "KAINO turns a plain-language request into an action on the open Rhino model. It reads the current selection, layers, and materials as context, settles any missing parameters, and proposes a plan for the designer to approve. It then writes and runs a script that creates or edits native Rhino objects, so the result stays fully editable. Because the conversation keeps its context, each follow-up prompt refines the previous step instead of starting over.",
       },
       {
         layout: "full",
         src: "Image/Project_13/03_DH_Proj13.svg",
         title: "System Architecture",
         text: "A request typed in plain language is first classified by task and domain. If a curated tool already exists in the Script Hub, it runs directly; chat and read requests act on the scene through Rhino MCP; new actions are clarified and planned step by step. For each step, KAINO senses the scene, generates a Python script, snapshots the model, runs the script locally, and verifies the result, rolling back and fixing it when needed. Reasoning and code generation run on a FastAPI and Strands agent gateway on AWS, powered by Claude on Amazon Bedrock.",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_13/04_DH_Proj13_2.mp4",
+        title: "From Reference Image to Model",
+        text: "KAINO can also start from an image. It reads a reference drawing together with a written brief, infers the building's structure and components, and breaks the work into an ordered plan. The plan becomes a script that generates the geometry by component and layer. KAINO then compares the result with the request, detects what is missing, and corrects its own script, while the designer guides further changes through conversation.",
       },
     ],
     },
@@ -479,9 +507,9 @@ const projects = [
     images: [
       {
         layout: "full",
-        src: "Image/Project_15/02_DH_Proj15.mp4",
-        title: "Unobstructed View Analysis",
-        text: "Asked to analyze unobstructed views across a model, the agent runs a Grasshopper definition through the GH Modifier dashboard, where designers adjust inputs such as grid size and test distance, review the share of good and blocked views per facade, and bake the results back into Rhino.",
+        src: "Image/Project_15/02_DH_Proj15_2.mp4",
+        title: "Environmental Analysis in the Modifier Panel",
+        text: "GH Modifier runs environmental analyses, such as unobstructed views and solar radiation, as Grasshopper definitions attached to the Rhino model. Each definition reads the context and analyzed massing by layer, divides the facades into a grid, and evaluates every cell against the surrounding buildings. Designers change inputs from the panel, compare the updated results in the viewport, charts, and summaries, and switch between analyses without opening the Grasshopper canvas.",
       },
       {
         layout: "full",
@@ -576,6 +604,18 @@ const projects = [
       //   reverse: true,
       //   layout: "single"
       // },
+      {
+        layout: "full",
+        src: "Image/Project_10/06_DH_Proj10.svg",
+        title: "Bottle Controller Breakdown",
+        text: "Each bottle hides the sensors, Arduino, and push button inside its shell.",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_10/07_DH_Proj10.svg",
+        title: "Bucket Breakdown",
+        text: "The bucket holds both bottles, so the whole game can be carried by its handle.",
+      },
       {
         layout: "full",
         src: "Image/Project_10/03_DH_Proj10.jpg", 
@@ -1046,13 +1086,17 @@ const projects = [
       },
       {
         layout: "full",
-        src: "Image/Project_7/08_DH_Proj7.jpg",
+        src: "Image/Project_7/11_DH_Proj7.svg",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_7/08_DH_Proj7_3.jpg",
         // title: "Full Width View",
         // text: ["Description that sits below the full-width image."],
       },
                         {
         layout: "full",
-        src: "Image/Project_7/02_DH_Proj7.mp4",
+        src: "Image/Project_7/02_DH_Proj7_3.mp4",
         // title: "Full Width View",
         // text: ["Description that sits below the full-width image."],
       },
@@ -1136,28 +1180,67 @@ const projects = [
       },
                   {
         layout: "full",
-        src: "Image/Project_5/03_DH_Proj5.jpg",
+        src: "Image/Project_5/03_DH_Proj5_3.jpg",
         title: "Masterplan Strategy",
         text: ["Located in East Jakarta (Klender), the pilot study covers an 800 m radius around Klender (Lama) Station, with a 400 m core focus area for development. The goal is to create the densest, mixed-use zone that supports walking and cycling, with select plots planned for higher density to meet future demand."],
       },
 
             {
         layout: "full",
-        src: "Image/Project_5/05_DH_Proj5.jpg",
-        // title: "Full Width View",
-        // text: ["Description that sits below the full-width image."],
-      },
-            {
-        layout: "full",
-        src: "Image/Project_5/06_DH_Proj5.jpg",
+        src: "Image/Project_5/05_DH_Proj5.svg",
         // title: "Full Width View",
         // text: ["Description that sits below the full-width image."],
       },
       {
         layout: "full",
-        src: "Image/Project_5/02_DH_Proj5.jpg",
+        src: "Image/Project_5/13_DH_Proj5.svg",
+        title: "How Walking Comfort Is Measured",
+        text: "The volume of pedestrians on each footpath comes from the shortest walks between homes and transit stops within 800 m. Footpath area divided by the people on it gives the space per pedestrian, which sets the grade from A (free) to F (congested).",
+      },
+            {
+        layout: "full",
+        src: "Image/Project_5/06_DH_Proj5.svg",
         // title: "Full Width View",
         // text: ["Description that sits below the full-width image."],
+      },
+      {
+        layout: "full",
+        src: "Image/Project_5/10_DH_Proj5.mp4",
+        title: "Walking Conditions After Improvement",
+        text: [
+          "In front of Klender Station, the footpath is narrow and broken up by vehicle entries and street vendors. The proposal opens the way to the station with a wider covered footpath, a raised crossing, and a pedestrian bridge.",
+          "Each footpath in the study area is plotted by how much space a pedestrian has and how many people pass per minute. In the current condition, the narrowest footpaths are the most crowded. After the improvement, the crowding eases and more of the footpath length becomes comfortable to walk.",
+        ],
+      },
+      {
+        layout: "full",
+        src: "Image/Project_5/09_DH_Proj5.svg",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_5/11_DH_Proj5.mp4",
+        title: "Southwest Quadrant After Improvement",
+        text: [
+          "Marked footpaths, a crossing, slow signs, and bollards separate people from vehicles, while the parcel setback gives more room to walk, sit, and park bicycles.",
+          "The results cover the footpaths around the Agriculture Centre and south of the railway.",
+        ],
+      },
+      {
+        layout: "full",
+        src: "Image/Project_5/14_DH_Proj5.svg",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_5/12_DH_Proj5.mp4",
+        title: "Northwest Quadrant After Improvement",
+        text: [
+          "A narrow alley becomes a slow, shared pathway with a community pavilion, bicycle parking, seating, and a playground.",
+          "The results cover the footpaths around the Rusunawa and north of the station.",
+        ],
+      },
+      {
+        layout: "full",
+        src: "Image/Project_5/15_DH_Proj5.svg",
       },
 
     ],
@@ -1353,13 +1436,13 @@ const projects = [
       // },
       {
         layout: "full",
-        src: "Image/Project_8/06_DH_Proj8.jpg",
+        src: "Image/Project_8/06_DH_Proj8.svg",
         title: "Design Quality Improvement",
         text: ["Visibility analysis provides a means of geometrically describing the spaces and forms of a building as seen from a specific position. As such, it considers both fixed, building-related factors like space and form, as well as temporal, experiential ones like visibility and movement impact."],
       },
             {
         layout: "full",
-        src: "Image/Project_8/07_DH_Proj8.jpg",
+        src: "Image/Project_8/07_DH_Proj8.svg",
         title: "Massing Quality Improvement",
         text: ["Compactness is adopted as a core spatial metric to guide design quality across the plan. By measuring the shape property of all visible space relative to a circle, compactness identifies zones where an observer's spatial experience is continuous and consistent. Using the isoperimetric quotient at every point in the plan, areas scoring closer to 1 are prioritized in the design enhancement strategy, as they indicate more spatially coherent and perceptually comfortable environments for occupants and pedestrians alike."],
       },
@@ -1371,7 +1454,7 @@ const projects = [
        },
        {
         layout: "full",
-        src: "Image/Project_8/02_DH_Proj8_2.jpg",
+        src: "Image/Project_8/02_DH_Proj8_2.svg",
         // title: "Mock Up Construction",
         // text: ["Using salvaged materials from the surrounding area, a 28 sqm mock-up house was built to demonstrate repair methods, helping residents understand the process successfully."],
       },

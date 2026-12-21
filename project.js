@@ -85,7 +85,7 @@ const imgs = p.images ? p.images : [];
 
 // Looping .mp4 clips render as silent autoplay video with no controls; everything else as <img>
 const media = (src, alt) => /\.mp4$/i.test(src)
-  ? `<video src="${src}" aria-label="${alt}" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback></video>`
+  ? `<video data-lazy-src="${src}" aria-label="${alt}" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback></video>`
   : `<img src="${src}" alt="${alt}" />`;
 
 if (imgs.length > 0) {
@@ -254,9 +254,75 @@ if (imgs.length > 0) {
   grid.innerHTML = '';
 }
 
+// 10. Previous / next project, in homepage order; the last project continues to the first
+const pager = document.getElementById('projectPager');
+[['Previous', -1, 'prev'], ['Next', 1, 'next']].forEach(([label, step, rel]) => {
+  const other = projects[(index + step + projects.length) % projects.length];
+  const link = document.createElement('a');
+  link.className = `pager-link pager-${rel}`;
+  link.href = `project.html?id=${encodeURIComponent(other.id)}`;
+  link.rel = rel;
+  const small = document.createElement('span');
+  small.className = 'pager-label';
+  small.textContent = label;
+  const icon = document.createElement('span');
+  icon.className = 'icon icon-back';
+  icon.setAttribute('aria-hidden', 'true');
+  small[step < 0 ? 'prepend' : 'append'](icon);
+  const title = document.createElement('span');
+  title.className = 'pager-title';
+  title.textContent = other.title;
+  link.append(small, title);
+  pager.append(link);
+});
+
+// Autoplay clips download only when nearly in view, and pause again once off screen
+const lazyVideos = document.querySelectorAll('#projectImageGrid video[data-lazy-src]');
+// Phones get a lighter 1080p copy (same name + _1080) of the largest recordings.
+const phoneCopies = ['02_DH_Proj13_3.mp4', '04_DH_Proj13_2.mp4', '02_DH_Proj15_2.mp4', '02_DH_Proj7_3.mp4'];
+const isPhone = window.matchMedia('(max-width: 600px), (max-height: 500px) and (hover: none)').matches;
+const videoSrc = src => isPhone && phoneCopies.includes(src.split('/').pop()) ? src.replace(/\.mp4$/, '_1080.mp4') : src;
+const startVideo = video => {
+  if (!video.getAttribute('src')) video.src = videoSrc(video.dataset.lazySrc);
+  video.play().catch(error => {
+    // Autoplay is blocked (e.g. iPhone low power mode): show controls so the clip can still be started.
+    if (error.name === 'NotAllowedError') { video.controls = true; video.classList.add('has-controls'); }
+  });
+};
+if ('IntersectionObserver' in window) {
+  const videoObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) startVideo(entry.target);
+    else entry.target.pause();
+  }), { rootMargin: '600px 0px' });
+  lazyVideos.forEach(video => videoObserver.observe(video));
+} else {
+  lazyVideos.forEach(startVideo);
+}
+
 document.querySelectorAll('#projectImageGrid img').forEach(img => {
   img.loading = 'lazy';
   img.decoding = 'async';
 });
+
+// Diagrams wider than the screen scroll sideways: say so below them, only while they really overflow
+const diagrams = [...document.querySelectorAll('#projectImageGrid .grid-img-inner > img[src$=".svg"]')].map(img => img.parentElement);
+const updateScrollHints = () => diagrams.forEach(box => {
+  const scrollable = box.scrollWidth > box.clientWidth + 8 && getComputedStyle(box).overflowX === 'auto';
+  let hint = box.nextElementSibling;
+  if (scrollable === Boolean(hint)) return;
+  box.classList.toggle('is-scrollable', scrollable);
+  if (!scrollable) { hint.remove(); box.removeAttribute('tabindex'); return; }
+  box.tabIndex = 0;
+  hint = document.createElement('p');
+  hint.className = 'scroll-hint';
+  hint.innerHTML = 'Swipe to see the full diagram <span class="icon icon-back" aria-hidden="true"></span>';
+  box.after(hint);
+});
+diagrams.forEach(box => {
+  const img = box.firstElementChild;
+  if (img.complete) updateScrollHints();
+  else img.addEventListener('load', updateScrollHints, { once: true });
+});
+window.addEventListener('resize', updateScrollHints);
 
 })();
