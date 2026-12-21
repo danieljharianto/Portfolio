@@ -243,13 +243,13 @@ const projects = [
         title: "Locomotion",
         text: "The same modules can also be connected into one chain. Lying on the floor, the chain bends at its joints and changes its shape and position, without any new parts.",
       },
-      {
-        layout: "full",
-        src: "Image/Project_20/30_DH_Proj20.mp4",
-        border: true, // black outline, the page has a white background
-        title: "Control Page",
-        text: "The Lattix page shows the robot in a 3D view next to the controls. It runs prepared demos on both towers or previews them in 3D, moves each joint, switches the magnets, starts the locomotion, and records poses to play or loop them as a motion. This recording was made in preview mode, without the real modules connected.",
-      },
+      // {
+      //   layout: "full",
+      //   src: "Image/Project_20/30_DH_Proj20.mp4",
+      //   border: true, // black outline, the page has a white background
+      //   title: "Control Page",
+      //   text: "The Lattix page shows the robot in a 3D view next to the controls. It runs prepared demos on both towers or previews them in 3D, moves each joint, switches the magnets, starts the locomotion, and records poses to play or loop them as a motion. This recording was made in preview mode, without the real modules connected.",
+      // },
       {
         layout: "full",
         src: "Image/Project_20/31_DH_Proj20.svg",
@@ -323,31 +323,31 @@ const projects = [
       {
         layout: "full",
         src: "Image/Project_17/06_DH_Proj17.jpg",
-        title: "Eaton Fire Portal: Terrain",
+        title: "Eaton Fire Portal - Urban Scale",
         text: "The Eaton Fire Portal places the research on a 3D terrain of the San Gabriel foothills. At the terrain scale, AVIRIS-3 burn severity (dNBR, Sept 2024 to Jan 2025) is draped over the mountains from unburned to high severity, with Altadena, Eaton Canyon, and Sierra Madre labeled. The layers panel switches between scale, terrain, dust particle, wind, fire spread, and human observation, and the timeline from January 5 to 17 shows the wind direction and activity for each hour, while the panel on the right reads the lead (Pb) concentration of the dust at the selected time.",
       },
       {
         layout: "full",
         src: "Image/Project_17/07_DH_Proj17.jpg",
-        title: "Eaton Fire Portal: Urban Scale and Dust Plume",
+        title: "Eaton Fire Portal -  Dust Plume",
         text: "At the urban scale of 1.2 km, the burn severity is shown block by block across Altadena, and the dust layer rises above it as a volume that follows the wind. Human observations are pinned to the map as first-hand accounts from local news and residents at the time and place they were reported, so the model data can be read alongside what people saw and felt on the ground.",
       },
       {
         layout: "full",
         src: "Image/Project_17/09_DH_Proj17.svg",
-        title: "Fire Spread Formula",
+        // title: "Fire Spread Formula",
         text: "The fire spread layer follows the wildland fire module of CAWFE (Coen 2013), simplified to run in the browser. HRRR wind is brought down to fuel height and sets how fast the front moves, the wind direction and terrain slope shape it, and each cell then releases heat as its chaparral burns down. The wind drives the fire, but the fire does not change the wind as it does in the full model, and the spread is kept inside the mapped fire perimeter.",
       },
       {
         layout: "full",
         src: "Image/Project_17/08_DH_Proj17.svg",
-        title: "Reference: Fire Spread Simulation",
+        title: "Fire Spread Simulation",
         text: "Six moments from the fire spread simulation, driven by HRRR wind on 3D terrain with relief exaggerated 1.5 times. The fire starts in Eaton Canyon on the evening of January 7, runs along the foothills in strong northeast wind, and reaches central Altadena around 1 am, when the GOES satellite measured its highest fire power. Half of the final area is burned by 5 am, growth peaks near 8 am as the fire climbs the mountains, and the full extent is reached by the end of January 8. Times and areas between ignition and the mapped perimeter are model results.",
       },
       {
         layout: "full",
         src: "Image/Project_17/10_DH_Proj17.svg",
-        title: "Reference: Smoke Simulation",
+        title: "Smoke Simulation",
         text: "Six moments from the smoke simulation on January 8 over a 3 km square of Altadena. Smoke rises from the cells burning in the fire spread model and is carried by HRRR wind as a Gaussian plume. Strong northeast wind keeps it low over the blocks through the night, with the most smoke at 5 am. At 6 am the fire burns fastest but the strongest wind thins the smoke, and when the wind drops at 9 am the last of it rises instead. Volumes are model estimates for vegetation smoke in the lowest 700 m, burning buildings are not included, and the fine swirls are illustrative.",
       },
     ],
@@ -514,7 +514,7 @@ const projects = [
       {
         layout: "full",
         src: "Image/Project_15/03_DH_Proj15.svg",
-        title: "Modifier Stack",
+        title: "System Architecture",
         text: "Any Rhino object can carry its own stack of Grasshopper modifiers, saved in the .3dm file. Each .gh file follows a simple contract, with an Inputs group of sliders and toggles and an Outputs group that passes geometry on, so steps such as extrude, subdivide, and twist can be chained, reordered, and tuned from a panel. Results are cached per file and drawn live in the viewport, and can be applied into the original object or baked as a new one while the stack stays editable.",
       },
     ],
@@ -1225,23 +1225,24 @@ const projects = [
           "The results cover the footpaths around the Agriculture Centre and south of the railway.",
         ],
       },
+      // {
+      //   layout: "full",
+      //   src: "Image/Project_5/15_DH_Proj5.svg",
+      // },
       {
         layout: "full",
         src: "Image/Project_5/14_DH_Proj5.svg",
       },
-      {
-        layout: "full",
-        src: "Image/Project_5/12_DH_Proj5.mp4",
-        title: "Northwest Quadrant After Improvement",
-        text: [
-          "A narrow alley becomes a slow, shared pathway with a community pavilion, bicycle parking, seating, and a playground.",
-          "The results cover the footpaths around the Rusunawa and north of the station.",
-        ],
-      },
-      {
-        layout: "full",
-        src: "Image/Project_5/15_DH_Proj5.svg",
-      },
+      // {
+      //   layout: "full",
+      //   src: "Image/Project_5/12_DH_Proj5.mp4",
+      //   title: "Northwest Quadrant After Improvement",
+      //   text: [
+      //     "A narrow alley becomes a slow, shared pathway with a community pavilion, bicycle parking, seating, and a playground.",
+      //     "The results cover the footpaths around the Rusunawa and north of the station.",
+      //   ],
+      // },
+
 
     ],
   },
