@@ -279,7 +279,7 @@ const pager = document.getElementById('projectPager');
 // Autoplay clips download only when nearly in view, and pause again once off screen
 const lazyVideos = document.querySelectorAll('#projectImageGrid video[data-lazy-src]');
 // Phones get a lighter 1080p copy (same name + _1080) of the largest recordings.
-const phoneCopies = ['02_DH_Proj13_3.mp4', '04_DH_Proj13_2.mp4', '02_DH_Proj15_2.mp4', '02_DH_Proj7_3.mp4'];
+const phoneCopies = ['02_DH_Proj13_3.mp4', '04_DH_Proj13_2.mp4', '02_DH_Proj15_2.mp4', '05_DH_Proj15.mp4', '02_DH_Proj7_3.mp4'];
 const isPhone = window.matchMedia('(max-width: 600px), (max-height: 500px) and (hover: none)').matches;
 const videoSrc = src => isPhone && phoneCopies.includes(src.split('/').pop()) ? src.replace(/\.mp4$/, '_1080.mp4') : src;
 const startVideo = video => {

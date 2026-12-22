@@ -3,11 +3,11 @@ const projects = [
     id: "13",
     title: "Reclaiming Necessity Coastal Demak",
     italicWord: "Coastal Demak",
-    tags: ["Research", "C#","Java Script","Python","Building Science","Discrete Math"],
+    tags: ["Research", "C#","JavaScript","Python","Building Science","Discrete Math"],
     desc: "Repurposing salvaged construction materials into resilient, affordable housing for a Central Java coastal community facing land subsidence and tidal flooding.",
     caption: "Salvaged-material housing for sinking coastal Demak",
-    highlight:"The project reimagines material waste as an asset for climate adaptation, supporting resilient housing and sustainable livelihoods in one of Indonesia’s most vulnerable coastal communities.",
-    long: "Rather than being a source of negative values, it could potentially serve as an alternative means of surviving under the natural degradation caused by sea level rise. The community of 285 houses in Bedono, Coastal Demak, Central Java, is the target of this project, which aims to introduce a fresh approach to construction by repurposing leftover materials for more advantageous investments. In addition to the economic challenges, purchasing new materials for house repairs is no longer feasible due to factors such as inflation and declining occupancy, which could potentially “suffocate” the community.",
+    highlight:"Leftover construction materials are reused to repair and raise houses in Bedono, Demak, a coastal community in Central Java that is sinking and flooding with the tide.",
+    long: "Construction waste is usually seen as a problem, but here it becomes a way to keep living with land subsidence and sea level rise. The project works with the 285 houses of Bedono in Coastal Demak, Central Java, and repairs them with leftover materials. Buying new materials for repairs is no longer possible for most families because of inflation and fewer residents, which could potentially “suffocate” the community.",
     year: "2021",
     medium: "Computational Design",
     image: "Image/Project_6/01_DH_Proj6.jpg",
@@ -18,7 +18,7 @@ const projects = [
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",
     prototype: {
       url: "https://koozarch.com/archipelago/reclaiming-necessity-dignifying-immaterial-debris-into-succor-habitation",
-      label: "Press Released"  
+      label: "Press Release"  
     },
     images: [
       { src: "Image/Project_6/02_DH_Proj6.jpg", 
@@ -58,7 +58,7 @@ const projects = [
              {
         layout: "full",
         src: "Image/Project_6/12_DH_Proj6.jpg",
-        title: "Higher IncomeHousing Resilience",
+        title: "Higher Income Housing Resilience",
         text: ["The three 42 sqm typologies common among higher-income households show greater baseline resilience. Both the Multi Gable and Long House survive up to 0.5 m, while the Concrete Slab House performs significantly better at 1.75 m. Elevating by 1 m extends the first two to 2 m tolerance, and just 0.75 m of elevation pushes the concrete slab threshold to 2.25 m — well above projected flood scenarios."],
       },
       // {
@@ -88,11 +88,11 @@ const projects = [
     id: "10",
     title: "Smoked County Relish",
     italicWord: "Relish",
-    tags: ["C#","Java Script","Python","Building Science","Discrete Math"],
-    desc: "Rethinking coastal culture to revoke poverty and technological disjunction in Indonesia",
+    tags: ["C#","JavaScript","Python","Building Science","Discrete Math"],
+    desc: "Reusing a heritage warehouse for the fish smokers of Semarang, a coastal community facing poverty and flooding",
     caption: "Fishing heritage and coastal resilience, Semarang",
     highlight: "Rooted in the cultural legacy of Semarang’s fishing communities, the proposal preserves heritage architecture while strengthening resilience against environmental degradation and social marginalization.",
-    long: "Indonesia, as a country consisting of islands, holds an affinity for coastal cultures. Evolve within absolute time; the indigenous support their lives by gaining the source and preserving it with various methods. Semarang City, located on northern Java Island, is famous for its smoked fish preservation. As they believe the technique is sea frontliners inheritance, they are stigmatized as second-class people. The design effort seeks appropriateness and reuse of heritage buildings to secure the perimeter and encourage community resilience. In tourism attraction strategy, they must race during environmental degradation.",
+    long: "Indonesia is an archipelago, and many of its cultures grew along the coast, where communities have long lived from the sea and preserved their catch in different ways. Semarang, on the north coast of Java, is known for smoked fish. The smokers see the technique as an inheritance from those who live on the sea front, yet they are treated as second-class citizens. The project reuses heritage buildings to protect the area and strengthen the community, and to draw visitors while the environment around it degrades.",
     year: "2021",
     medium: "Computational Design",
     prototype: {
@@ -108,13 +108,13 @@ const projects = [
     images: [
       { src: "Image/Project_4/11_DH_Proj4.jpg", 
         title: "Historical Evidence as Catalyst",
-        text: "Bandarharjo’s coastal location along the Semarang River has long supported a strong fish-smoking tradition that sustains local livelihoods and drives a circular economy. Using simple, natural tools—coconut fiber fuel, bamboo skewers, and wooden fans, the community prepares smoked fish that is later cooked into local dishes such as yellow broth fish soup and stir-fry.",   
+        text: "Bandarharjo’s coastal location along the Semarang River has long supported a strong fish-smoking tradition that sustains local livelihoods and drives a circular economy. Using simple, natural tools (coconut fiber fuel, bamboo skewers, and wooden fans), the community prepares smoked fish that is later cooked into local dishes such as yellow broth fish soup and stir-fry.",   
         reverse: false,
         layout: "single"
       },
       { src: "Image/Project_4/12_DH_Proj4.jpg", 
         title: "Annihilate Placelessness",
-        text: "Scattered along the Semarang River, traditional fish-smoking houses reflect cultural values rooted in the Semarang Old Town. To preserve this heritage amid land subsidence and tidal flooding, an abandoned colonial warehouse is repurposed into a fish-smoking complex. This adaptive reuse honors local identity, activates the riverfront, and provides a resilient space that sustains both the tradition and the community’s pride.",   
+        text: "Scattered along the Semarang River, traditional fish-smoking houses reflect cultural values rooted in the Semarang Old Town. To preserve this heritage amid land subsidence and tidal flooding, an abandoned colonial warehouse is repurposed into a fish-smoking complex. The reuse keeps the tradition in its place, brings activity back to the riverfront, and gives the smokers a building that can cope with flooding.",   
         reverse: true,
         layout: "single"
       },
@@ -126,7 +126,7 @@ const projects = [
       },
       { src: "Image/Project_4/09_DH_Proj4_2.jpg", 
         title: "Algorithm Approach",
-        text: "The fish-smoking compound design empowers residents by optimizing neighborhood-sourced materials, processed computationally using the marching cubes algorithm. Materials are sorted, matched to building components, and quantified, improving efficiency while accurately estimating construction costs." ,  
+        text: "The fish-smoking compound is built from materials found in the neighborhood. A marching cubes algorithm sorts the materials, matches them to building components, and counts them, which gives an accurate estimate of the construction cost." ,  
         reverse: true,
         layout: "single"
       },
@@ -148,7 +148,7 @@ const projects = [
       },
       { src: "Image/Project_4/06_DH_Proj4.jpg", 
         title: "Retrofitting Commercial Hub",
-        text: "The building’s main façade serves as a gateway, emphasizing its role as a symbolic and functional entry point to the fish smoking compound, bridging into the heart of the heritage and community. The concept involves revitalizing the community’s role as a central point of commerce. It also ensures destination needs while maintaining its historical significance.",   
+        text: "The main façade is the entrance to the fish-smoking compound and the heritage area behind it. The building becomes a place of trade for the community again, serving visitors while keeping its historical character.",   
         reverse: true,
         layout: "single"
       },
@@ -169,7 +169,7 @@ const projects = [
       // },
       { src: "Image/Project_4/07_DH_Proj4.jpg", 
         title: "Material Stratification",
-        text: "Structural frame from reclaimed hardwood; secondary infill panels from bamboo weaving; roofing from reused corrugated metal elevated for ventilation. The tectonic expression remains honest—joints are visible, connections bolted rather than concealed—celebrating the afterlife of materials." ,  
+        text: "The structural frame uses reclaimed hardwood, the infill panels are woven bamboo, and the roof is reused corrugated metal raised for ventilation. Joints are left visible and bolted, so it is clear how the reused materials are put together." ,  
         reverse: false,
         layout: "single"
       },
@@ -456,8 +456,8 @@ const projects = [
     tags: ["AI Agent", "Rhino SDK", "C#", "Conversational Design"],
     desc: "Conversational AI design assistant for Rhino, developed with the KPFui team to let designers query and control models through natural language.",
     caption: "Conversational AI agent for Rhino @ KPFui",
-    highlight: "KAINO embeds a conversational AI agent directly into Rhino, letting designers ask questions, run commands, and iterate on models through natural language instead of manual scripting.",
-    long: "KAINO is an AI agent built for Rhino that translates natural language into design actions, allowing designers to query model state, trigger operations, and iterate on geometry through conversation. Developed with the KPFui team, it aims to lower the barrier between design intent and execution inside the Rhino environment.",
+    highlight: "KAINO is an AI agent inside Rhino. Designers ask questions, run commands, and change their models in plain language instead of writing scripts.",
+    long: "KAINO turns natural language into actions in Rhino: it reads the state of the model, runs operations, and edits geometry over a conversation. It was developed with the KPFui team so designers can go from an idea to a change in the model without leaving Rhino.",
     year: "2026",
     medium: "Software / AI Agent",
     image: "Image/Project_13/01_DH_Proj13.jpg",
@@ -494,8 +494,8 @@ const projects = [
     tags: ["Grasshopper Plugin", "C#", "AI Agent", "KPFui"],
     desc: "Grasshopper extension of KAINO that adds a parameter-control dashboard, giving designers a direct interface to interact with the AI agent inside Grasshopper.",
     caption: "Parameter dashboard for KAINO inside Grasshopper @ KPFui",
-    highlight: "GH Modifier extends KAINO into Grasshopper as a dashboard for parameter control, letting designers steer the AI agent's outputs directly within their parametric workflow.",
-    long: "GH Modifier is a Grasshopper extension of KAINO that surfaces a parameter-control dashboard inside the canvas, enabling designers to configure inputs and interact with the AI agent without leaving their Grasshopper workflow. Developed with the KPFui team, it bridges conversational AI control with the parametric design environment.",
+    highlight: "GH Modifier brings KAINO into Grasshopper as a panel of parameters, so designers can adjust what the AI agent produces inside their parametric workflow.",
+    long: "GH Modifier is a Grasshopper extension of KAINO, developed with the KPFui team. A dashboard shows the inputs of each definition, so designers can set them and work with the AI agent without leaving Grasshopper.",
     year: "2026",
     medium: "Software / Plugin",
     image: "Image/Project_15/01_DH_Proj15.jpg",
@@ -514,8 +514,20 @@ const projects = [
       {
         layout: "full",
         src: "Image/Project_15/03_DH_Proj15.svg",
-        title: "System Architecture",
-        text: "Any Rhino object can carry its own stack of Grasshopper modifiers, saved in the .3dm file. Each .gh file follows a simple contract, with an Inputs group of sliders and toggles and an Outputs group that passes geometry on, so steps such as extrude, subdivide, and twist can be chained, reordered, and tuned from a panel. Results are cached per file and drawn live in the viewport, and can be applied into the original object or baked as a new one while the stack stays editable.",
+        title: "From Rhino Object to Live Result",
+        text: "Any Rhino object can carry its own stack of Grasshopper modifiers, saved in the .3dm file. When the object is selected, the plugin reads that stack, parses each .gh file once and caches it, and shows the inputs as a panel. Changes are solved when Rhino is idle and drawn live in the viewport. The result can be applied into the original object or baked as a new one while the stack stays editable.",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_15/04_DH_Proj15.svg",
+        title: "Modifier Stack and .gh Contract",
+        text: "Each .gh file follows a simple contract: a GeomIn parameter, an Inputs group of sliders and toggles, and an Outputs group. The geometry output of one step becomes the input of the next, so steps such as extrude, subdivide, and twist can be chained, reordered, and tuned from the panel. Charts, tables, and values from the Outputs group are shown in the panel, and steps that have not changed are taken from the cache instead of being solved again.",
+      },
+      {
+        layout: "full",
+        src: "Image/Project_15/05_DH_Proj15.mp4",
+        title: "Program Area Calculation",
+        text: "The same panel also handles program areas for a mixed-use tower. The definition reads each program mass by layer, cuts it into floor plates at the chosen floor height, and deducts the core where it passes through. Designers can change the floor height or reassign the use of a mass, for example turning the hotel block into residential, and the floor count, GFA, and NFA per program update in the table and chart while the plates are redrawn in the viewport.",
       },
     ],
     },
@@ -526,8 +538,8 @@ const projects = [
     tags: ["1D Game", "Product Design","P5.js","Arduino"],
     desc: "A one dimensional rhythm-driven carbonation battle where players build as much pressure in the soda bottle as possible.",
     caption: "1D rhythm game of soda-bottle pressure @ MIT",
-    highlight: "A fast-paced rhythm battle where players race to build maximum pressure in a soda bottle through tapping and shaking. The first bottle to pop determines the winner in an explosive showdown.",
-    long: "Fizzy Frenzy is a rhythm-based game where players compete to build up maximum pressure inside a soda bottle. Players tap and shake controllers in a test of speed, focus, and resilience, with the outcome revealed when both bottles pop The game combines physical interaction with digital feedback, creating an engaging and competitive experience that celebrates the simple joy of opening a fizzy drink.",
+    highlight: "A two-player rhythm game in which each player builds pressure in a soda bottle by tapping and shaking it. The first bottle to pop wins.",
+    long: "Fizzy Frenzy is a rhythm game in which two players compete to build up pressure inside a soda bottle. They tap and shake bottle-shaped controllers, and the result is revealed when the bottles pop. The controllers are physical, the feedback is on screen, and the whole game is built around the moment of opening a fizzy drink.",
     year: "2026",
     medium: "Industrial Design / Game",
     image: "Image/Project_10/01_DH_Proj10.jpg", 
@@ -539,7 +551,7 @@ const projects = [
     images: [
       { src: "Image/Project_10/02_DH_Proj10.jpg", 
         title: "Rhythm Mechanics",
-        text: "The game introduces an interactive system built using p5.js and a microcontroller to translate rhythmic inputs into real-time carbonation pressure.",   
+        text: "The game runs in p5.js, and a microcontroller reads the players’ inputs and turns their rhythm into carbonation pressure in real time.",   
         reverse: false,
         layout: "single"
       },
@@ -551,15 +563,15 @@ const projects = [
       },
       { src: "Image/Project_10/04_DH_Proj10.jpg", 
         title: "Man-Made Game Design",
-        text: "The game exposes the mechanics of pressure as a designed condition, combining p5.js and microcontroller inputs to create a responsive, constructed environment.",   
+        text: "Pressure is the one rule of the game, and players can see it change on screen with every tap, shake, and twist of the controllers.",   
         reverse: true,
         layout: "single"
       },
       {
         layout: "duo",    
         srcs: [
-          { src:"Image/Project_10/05_DH_Proj10_1.mp4", title: 'Clink to Start', text: 'A magnetic reed switch or Hall effect sensor connected to an Arduino detects when a bottle is struck or clinked. The impact causes a magnet (embedded in or attached to the bottle cap or neck) to pass near the sensor, triggering a digital input pin on the Arduino. ' },
-          { src:"Image/Project_10/05_DH_Proj10_2.mp4", title: 'Tap on Rhythm', text: 'A momentary arcade push button wired to an Arduino digital input pin detects when a player presses the button. Each tap triggers a rising edge signal that the microcontroller reads and timestamps.' },
+          { src:"Image/Project_10/05_DH_Proj10_1.mp4", title: 'Clink to Start', text: 'A magnetic sensor connected to the Arduino detects when the bottles are clinked together. A magnet in the bottle passes the sensor on impact, triggering a digital input that starts the game. ' },
+          { src:"Image/Project_10/05_DH_Proj10_2.mp4", title: 'Tap on Rhythm', text: 'An arcade push button is wired to a digital input of the Arduino. Each tap is read as a rising edge and timestamped, so the game can tell whether it landed on the beat.' },
           ],
         // title: "Dayak Cosmology and the Meaning of Nature",
         // text: ["Dayak cosmology unites land, spirits, and humans within interconnected cosmic realms. The sacred meranti tree links physical and ancestral worlds and is used only for essential needs. Through ritual sacrifice and liver divination, territorial decisions align with cosmic balance, making forest defense both political resistance and sacred obligation."],
@@ -567,8 +579,8 @@ const projects = [
       {
         layout: "duo",    
         srcs: [
-          { src:"Image/Project_10/05_DH_Proj10_3.mp4", title: 'Shake to Build Pressure', text: 'A tilt sensor detects angular displacement and orientation changes. As a user tilts or rocks the device/object in different directions, the sensor triggers when the tilt angle exceeds a threshold and accumulate a "pressure" meter.' },
-          { src:"Image/Project_10/05_DH_Proj10_4.mp4", title: 'Twist to Reveal the Winner', text: 'A rotary encoder or potentiometer connected to an Arduino detects rotational movement. As a user twists the device, the sensor generates pulses or analog signals that the microcontroller interprets to determine the rotation angle and direction.' },
+          { src:"Image/Project_10/05_DH_Proj10_3.mp4", title: 'Shake to Build Pressure', text: 'A tilt sensor triggers each time the bottle is tilted past a set angle, and every shake adds to the pressure meter.' },
+          { src:"Image/Project_10/05_DH_Proj10_4.mp4", title: 'Twist to Reveal the Winner', text: 'A rotary sensor on the Arduino reads how far and in which direction the player twists the bottle, which opens it and reveals the winner.' },
         ],
         // title: "Dayak Cosmology and the Meaning of Nature",
         // text: ["Dayak cosmology unites land, spirits, and humans within interconnected cosmic realms. The sacred meranti tree links physical and ancestral worlds and is used only for essential needs. Through ritual sacrifice and liver divination, territorial decisions align with cosmic balance, making forest defense both political resistance and sacred obligation."],
@@ -631,9 +643,9 @@ const projects = [
     title: "Room Beats",
     italicWord: "Beats",
     tags: ["Sound Design", "AI", "Product Design", "Music"],
-    desc: "An AI-driven rhythmic system that turns everyday objects into musical instruments through tapping.",
+    desc: "Small tapping figures that turn everyday objects into drums, with rhythms arranged by AI.",
     caption: "AI rhythms tapped out on everyday objects @ MIT",
-    highlight: "RoomBeats is an AI-driven rhythmic system that transforms everyday objects into musical instruments through tapping, asking whether AI can interpret music genres from the objects around us and turn them into spatial rhythms in real environments.",
+    highlight: "RoomBeats turns everyday objects into drums. Small figures tap the surfaces they sit on, and an AI model arranges the recorded sounds into a rhythm in the chosen genre, played back by the figures in the room.",
     long: [
       "RoomBeats pairs a handheld controller with a set of small tapping figures that can be placed on any surface, such as a wooden bench, a glass bottle, or a concrete ledge. Each figure records the sound of the object it sits on, and once a genre is chosen, an AI model classifies those samples into drum parts and composes a rhythm that the figures physically tap out in real time.",
       "Developed with Anita Lin, the project treats interiors and landscapes as responsive acoustic ecosystems in which space and materiality shape the musical output. It remains an ongoing exploration, with a wireless second version and a custom PCB in development.",
@@ -659,6 +671,14 @@ const projects = [
         title: "Tapping Figures",
         text: "Each numbered figure contains a solenoid that strikes the surface beneath it and a microphone that captures the resulting sound, turning whatever it sits on into a percussion instrument.",
       },
+      // {
+      //   layout: "full",
+      //   src: "Image/Project_12/15_DH_Proj12.mp4",
+      //   poster: "Image/Project_12/15_DH_Proj12.jpg",
+      //   controls: true,
+      //   title: "Tapping in Rhythm",
+      //   text: "When a beat plays, each solenoid pushes the cap of its figure down onto the surface and a spring returns it, so every hit is both a movement and a sound. Figures assigned to different drum parts take turns, and the sound of each hit depends on the material underneath. When the tempo rises, from 100 up to 180 bpm, the hits come closer together and each cap still springs back before the next one. Play with sound on.",
+      // },
       {
         layout: "full",
         src: "Image/Project_12/08_DH_Proj12.svg", 
@@ -833,8 +853,8 @@ const projects = [
     tags: ["ULI Student Competition", "Urban Design","Master Plan","Computational Design"],
     desc: "Urban Land Institute (ULI) Americas Student Competition finalist proposal rejuvenating a commercial masterplan in Austin, Texas.",
     caption: "Commercial masterplan revival, Austin · ULI Americas finalist",
-    highlight: "Common Ground reimagines an underperforming commercial site in Austin as a mixed-use, community-oriented masterplan, advancing as a finalist proposal in the 2026 ULI Americas Student Competition.",
-    long: "Common Ground is a finalist proposal in the 2026 Urban Land Institute (ULI) Americas Student Competition, rejuvenating an aging commercial site in Austin, Texas into a mixed-use masterplan. The proposal reimagines underutilized retail land as a walkable, community-oriented district, balancing market viability with public space, connectivity, and long-term resilience.",
+    highlight: "Common Ground turns an underused shopping center in Austin into a mixed-use neighborhood. It was a finalist in the 2026 ULI Americas Student Competition.",
+    long: "Common Ground is a finalist proposal in the 2026 Urban Land Institute (ULI) Americas Student Competition for an aging commercial site in Austin, Texas. The underused retail land becomes a walkable mixed-use district, where new housing and shops are balanced with public space and connections to the neighborhoods around it.",
     year: "2026",
     medium: "Finalist Proposal",
     image: "Image/Project_11/01_DH_Proj11.jpg", 
@@ -845,7 +865,7 @@ const projects = [
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
     prototype: {
       url: "https://americas.uli.org/2026-uli-hines-student-competition-finalist-common-ground-harvard-university-massachusetts-institute-of-technology-mit/",
-      label: "Press Released"  
+      label: "Press Release"  
     },
     images: [
       {
@@ -856,7 +876,7 @@ const projects = [
       },
       { src: "Image/Project_11/12_DH_Proj11.jpg", 
         title: "The Rehoused H.E.B. as an Anchor",
-        text: "The rehoused H.E.B. flagship anchors Phase 1 and establishes the site’s economic baseline. Lifted above the Bridgepoint Commons, the grocery opens onto a landscaped public realm, turning an everyday destination into the threshold of a new civic spine.",   
+        text: "The rehoused H.E.B. flagship anchors Phase 1 and establishes the site’s economic baseline. Lifted above the Bridgepoint Commons, the grocery opens onto a landscaped public space, so the weekly grocery trip leads people into the new public spine.",   
         reverse: false,
         layout: "feature"
       },
@@ -914,11 +934,11 @@ const projects = [
     id: "08",
     title: "South Bronx Pedestrian Atlas",
     italicWord: "Pedestrian Atlas",
-    tags: ["Web Mapping", "Mapbox GL JS", "C#", "JavaScript","Digital Commisioning"],
+    tags: ["Web Mapping", "Mapbox GL JS", "C#", "JavaScript","Digital Commissioning"],
     desc: "Interactive web application visualizing pedestrian density, traffic flows, and PLOS across the South Bronx.",
     caption: "Pedestrian density and PLOS mapping, South Bronx",
-    highlight: "Reimagining South Bronx streets as people-first public spaces, this proposal reallocates excess roadway space to improve pedestrian safety, expand community use, and support more equitable mobility.",
-    long: "This proposal advances an integrated strategy to transform South Bronx streets into safer, more inclusive, and community oriented public spaces by rebalancing movement and place. Although many corridors experience high pedestrian volumes, they continue to function primarily as vehicular thoroughfares, creating unsafe and stressful walking environments. Through traffic counts, pedestrian flow mapping, and density analysis, the strategy identifies redundant travel lanes and underutilized right of way that can be reallocated to widen sidewalks, enhance crossings, and introduce flexible public space. Corridors with excess vehicular capacity are prioritized for activation through the Open Streets program, incorporating modular and movable furniture to accommodate daily activities, local markets, and community gatherings. Mobility systems are reorganized through time based freight management, designated loading zones, and integrated bicycle, micromobility, and transit infrastructure. Together, these interventions reduce conflicts, improve circulation efficiency, and support a more equitable and people centered street environment.",
+    highlight: "An interactive map of pedestrian density, traffic flows, and pedestrian level of service (PLOS) across the South Bronx, used to find roadway space that can be given back to people on foot.",
+    long: "Many South Bronx corridors carry high pedestrian volumes but still work mainly as routes for vehicles, which makes walking unsafe and stressful. Traffic counts, pedestrian flow mapping, and density analysis show which travel lanes are redundant and where the right of way is underused. That space can widen sidewalks, improve crossings, and hold flexible public space. Corridors with extra vehicle capacity are proposed for the Open Streets program, with movable furniture for daily activities, local markets, and gatherings. Freight moves to set times and loading zones, and bicycle, micromobility, and transit routes are planned together, so fewer movements conflict on the street.",
     year: "2025",
     medium: "Web Application",
     image: "Image/Project_2/01_DH_Proj2.jpg",
@@ -933,19 +953,19 @@ const projects = [
     color: "linear-gradient(135deg, #4a5e28 0%, #3d4e1f 100%)",
     images: [
       { src: "Image/Project_2/02_DH_Proj2.jpg", 
-        title: "Mobility Publlic Engagement",
-        text: "Grounded in pedestrian and traffic analysis and informed by community engagement with South Bronx Unite, the project balances lived experience with data-driven design. In partnership with NYC EDC, it reallocates excess roadway into wider sidewalks, flexible Open Streets, and modular public furniture, while coordinating freight and mobility to reduce conflicts.",   
+        title: "Mobility Public Engagement",
+        text: "The pedestrian and traffic analysis was discussed with residents through South Bronx Unite, so the data could be checked against their daily experience. With NYC EDC, the project turns excess roadway into wider sidewalks, Open Streets, and modular public furniture, and coordinates freight and other mobility to reduce conflicts.",   
         reverse: false,
         layout: "feature"
       },
       { src: "Image/Project_2/11_DH_Proj2.png", 
         title: "From Analysis to Initiative",
-        text: "This project translates performative urban analysis into tangible public action by using data on pedestrian movement, street capacity, and everyday use to directly inform community-led interventions. Rather than remaining abstract, analytical findings are tested on the ground through the Open Streets program, where excess roadway is temporarily reclaimed and activated as part of public community festivals." ,  
+        text: "Data on pedestrian movement, street capacity, and everyday use guided interventions led by the community. The findings were tested on the ground through the Open Streets program, where excess roadway was temporarily closed to cars and used for community festivals." ,  
         layout: "full"
       },
       { src: "Image/Project_2/03_DH_Proj2.jpg",
         title: "Open Data and Mobility Knowledge",
-        text: "The digital platform uses intuitive maps, visuals, and interactive tools to help residents and decision-makers explore street conditions, movement patterns, and opportunities. By simplifying complex data, it makes information clear, transparent, and actionable for public engagement.",   
+        text: "The web platform shows street conditions, movement patterns, and opportunities on interactive maps, so residents and decision-makers can explore the data themselves and bring it to public discussions.",   
         reverse: false,
         layout: "feature"
       },
@@ -1000,10 +1020,10 @@ const projects = [
     title: "Orangoplan",
     italicWord: "Grasshopper Plugin",
     tags: ["C#", "Python","Grasshopper SDK",".NET Development"],
-    desc: "Grasshopper plug enabling real-time urban design and planning prototyping.",
+    desc: "Grasshopper plugin for real-time urban design and planning prototypes.",
     caption: "Grasshopper plugin for real-time urban planning",
-    highlight: "OrangoPlan is a parametric urban design toolkit that streamlines the creation, analysis, and visualization of complex planning workflows. It empowers designers to rapidly generate and evaluate adaptive street networks, land-use scenarios, building massing, public spaces, and infrastructure systems.",
-    long: "OrangoPlan provides parametric tools to model, analyze, and visualize complex urban design workflows. It enables designers and planners to create adaptive street networks, land-use layouts, building massing, public space configurations, and infrastructure simulations.",
+    highlight: "OrangoPlan is a Grasshopper plugin for urban design. It generates street networks, land-use layouts, building massing, and public spaces, and measures each option, so planners can test many scenarios quickly.",
+    long: "The plugin contains components to model, analyze, and visualize an urban plan, from the street network and land-use layout to building massing, public space, and infrastructure.",
     year: "2024",
     medium: "Software / Plugin",
     image: "Image/Project_3/01_DH_Proj3.jpg",
@@ -1019,7 +1039,7 @@ const projects = [
     images: [
       { src: "Image/Project_3/02_DH_Proj3.jpg", 
         title: "Digital Toolkit for Urban Design",
-        text: "The plugin helps make better decisions by combining spreadsheets, planning rules, and measurable factors to improve city design, livability, and sustainability. This tool is ideal for master planning, zoning studies, and rapid prototyping of urban-scale interventions.",   
+        text: "The plugin combines spreadsheets, planning rules, and measurable factors in one Grasshopper definition. It is used for master plans, zoning studies, and quick tests of urban-scale interventions.",   
         reverse: false,
         layout: "single"
       },
@@ -1034,7 +1054,7 @@ const projects = [
         src: "Image/Project_3/03_DH_Proj3.jpg",
         maxWidth: 889, // native size, so the toolbar labels stay close to the description text
         title: "Plugin Capabilities",
-        text: ["It also bridges the gap between urban analysis and design implementation. Analytical inputs such as density limits, circulation patterns, land-use allocation, and regulatory constraints can be directly translated into spatial configurations, allowing designers to test multiple development scenarios in real time. By integrating evaluation and design within a single workflow, the tool supports efficient iteration, helping planners quickly compare alternatives, assess performance, and refine proposals that respond to both planning regulations and urban design objectives."],
+        text: ["Planning inputs such as density limits, circulation patterns, land-use allocation, and regulations are turned directly into spatial layouts. Changing an input updates the layout and its measurements in real time, so planners can compare several development scenarios against the regulations and the design goals."],
       },
           {
         layout: "full",
@@ -1055,10 +1075,10 @@ const projects = [
     title: "Nusantara Urban Design Guidelines",
     italicWord: "Urban Design Guidelines",
     tags: ["Research", "C#", "Python", "Planning Modelling"],
-    desc: "Urban guidelines that integrate urban analytics from precinct to parcel scale to drive performance-based into future-ready development.",
+    desc: "Urban design guidelines that use urban analytics from the precinct to the parcel scale to set performance targets for development.",
     caption: "Performance-based guidelines for Indonesia's new capital",
-    highlight: "The Government Core (KIPP) master plan for Indonesia’s new capital establishes a future-ready urban framework that integrates governance, education, and wellness through data-driven planning and archipelago-inspired design.",
-    long: "The Government Core (KIPP) Urban Design Development spans 6,671 hectares and is organized into three sub-planning areas: 1A (Government Center), 1B (Education Center), and 1C (Wellness Center), structured around an archipelago-inspired urban form. The plan integrates modeling, visualization, and analytical tools to support decision-making, with the Nusantara Urban Design Guidelines guiding development from precinct to parcel scale to ensure alignment with performance targets and a future-ready city vision.",
+    highlight: "Urban design guidelines for the Government Core (KIPP) of Indonesia’s new capital, which is divided into areas for government, education, and wellness and guided plot by plot with measured targets.",
+    long: "The Government Core (KIPP) Urban Design Development spans 6,671 hectares and is organized into three sub-planning areas: 1A (Government Center), 1B (Education Center), and 1C (Wellness Center), structured around an archipelago-inspired urban form. Modeling, visualization, and analysis tools support each decision, and the Nusantara Urban Design Guidelines set performance targets from the precinct down to each parcel.",
     year: "2022",
     medium: "Computational Design",
     image: "Image/Project_7/07_DH_Proj7.jpg",
@@ -1111,7 +1131,7 @@ const projects = [
       // },
       { src: "Image/Project_7/05_DH_Proj7.jpg", 
         title: "Plot Densification Guides",
-        text: "As one of the detailed precincts, the education area is the heart of Sub Planning 1B, with the main function of Edu-town focusing on an integrated education and research complex supported by low- to high-density residential, amenities, and commercials.The computational approach creates development parameters that consider current design preferences and natural conditions. " ,  
+        text: "As one of the detailed precincts, the education area is the heart of Sub Planning 1B, with the main function of Edu-town focusing on an integrated education and research complex supported by low- to high-density residential, amenities, and commercial areas. The computational approach creates development parameters that consider current design preferences and natural conditions. " ,  
         reverse: false,
         layout: "feature"
       },
@@ -1123,7 +1143,7 @@ const projects = [
       },
       { src: "Image/Project_7/10_DH_Proj7.jpg", 
         title: "Tailored Design Recommendations",
-        text: "Each designed plot parameter includes total developable area, FAR, BCR, and maximum tower inside the plot. Based on this self-created development parameter, it can be summarized to gain more insights about the Edu-town area, referring to its forecast density, occupancy, and employment numbers that correspond to further implementations.",   
+        text: "Each designed plot parameter includes total developable area, FAR, BCR, and maximum tower inside the plot. These parameters are summarized for the whole Edu-town area to forecast its density, occupancy, and employment, which guide the next stages of implementation.",   
         reverse: true,
         layout: "feature"
       },
@@ -1150,8 +1170,8 @@ const projects = [
     tags: ["Research", "C#", "Python", "Urban Mobility", "KIAT"],
     desc: "TOD-POD implementation template developed in collaboration with KIAT (Indonesia Australia Partnership for Infrastructure) to shape urban mobility in the Jakarta Metropolitan Area.",
     caption: "Transit-oriented development template @ KIAT",
-    highlight: "Developed in collaboration with KIAT (Indonesia Australia Partnership for Infrastructure), the project addresses the implementation gap in urban planning, promoting Transit-Oriented Development and walkable urban environments as key frameworks for Jakarta’s future growth.",
-    long: "Developed in collaboration with KIAT (Indonesia Australia Partnership for Infrastructure), this project addresses the Jakarta metropolitan area (Jabodetabek), which consists of Jakarta, Bogor, Depok, Tangerang, and Bekasi, covering over 6,438 sq km, and is considered the second largest metropolitan area in the world after the Tokyo metropolitan area in Japan (14,034 sq km). The metropolitan area is home to a population of 40 million people in 2022. There has been relatively little focus on the ‘implementation’ of strategic imperatives, with most urban development and transit initiatives emerging through either reactive or speculative means. Therefore, the city’s planning administration needs to strengthen its understanding and knowledge in planning Transit-Oriented Development (TOD) and Pedestrian-Oriented Design (POD).",
+    highlight: "Developed in collaboration with KIAT (Indonesia Australia Partnership for Infrastructure), the project is a template that helps Jakarta put Transit-Oriented Development and walkable streets into practice.",
+    long: "Developed in collaboration with KIAT (Indonesia Australia Partnership for Infrastructure), this project addresses the Jakarta metropolitan area (Jabodetabek), which consists of Jakarta, Bogor, Depok, Tangerang, and Bekasi, covering over 6,438 sq km, and is considered the second largest metropolitan area in the world after the Tokyo metropolitan area in Japan (14,034 sq km). The metropolitan area is home to a population of 40 million people in 2022. Little attention has gone to putting these plans into practice, and most development and transit projects have been reactive or speculative. The project therefore helps the city’s planning administration build knowledge in Transit-Oriented Development (TOD) and Pedestrian-Oriented Design (POD).",
     year: "2023",
     medium: "Computational Design",
     image: "Image/Project_5/01_DH_Proj5.jpg",
@@ -1174,7 +1194,7 @@ const projects = [
       // },
             { src: "Image/Project_5/08_DH_Proj5.jpg", 
         title: "User Experience Initiative",
-        text: "To facilitate seamless footpath connectivity between public transport modes and public facilities such as markets, schools, parks, and others, the TOD-POD must provide a continuous guiding block path and a standardized ramp." ,  
+        text: "To connect transit stops with markets, schools, parks, and other facilities, the TOD-POD needs a continuous footpath with tactile guiding blocks and standard ramps." ,  
         reverse: true,
         layout: "single"
       },
@@ -1254,18 +1274,18 @@ const projects = [
     tags: ["Competition", "Urban Design", "Infrastructure", "Computational Design"],
     desc: "Winning proposal for Singapore's North South Corridor, developed with Henning Larsen as the lead design team for Singapore's Land Transport Authority (LTA).",
     caption: "Winning corridor proposal for LTA @ Henning Larsen",
-    highlight: "Working alongside Henning Larsen as the winning team, the project reimagines the North South Corridor as an integrated transit and public realm spine for Singapore, developed for Singapore's Land Transport Authority (LTA).",
-    long: "Developed for Singapore's Land Transport Authority (LTA) in collaboration with Henning Larsen as the winning design team, North South Corridor (NSC) establishes an integrated framework for one of Singapore's key transit and urban corridors. Custom computational workflows organized spatial, infrastructure, and urban design inputs into a flexible decision-making process, enabling rapid testing of alignments, public realm configurations, and development scenarios along the corridor.",
+    highlight: "With Henning Larsen as the winning team, the project redesigns Singapore's North South Corridor for the Land Transport Authority (LTA) as a street for buses, walking, cycling, and public space above a new road tunnel.",
+    long: "Developed for Singapore's Land Transport Authority (LTA) in collaboration with Henning Larsen as the winning design team, North South Corridor (NSC) sets a framework for one of Singapore's main transit and urban corridors. Custom computational workflows brought spatial, infrastructure, and urban design inputs together, so alignments, public space layouts, and development scenarios along the corridor could be tested quickly.",
     year: "2024",
     medium: "GIS Analysis and Computational Design",
     image: "Image/Project_14/01_DH_Proj14.jpg",
     thumb: "Image/Thumb/14.webp", // index page tile
         prototype: {
       url: "  https://www.youtube.com/watch?v=Er7n4QQMIcw",
-      label: "Press Released"  
+      label: "Press Release"  
     },
     location: "Singapore",
-    status: "On Progress",
+    status: "In Progress",
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",
     images: [
       {
@@ -1322,7 +1342,7 @@ const projects = [
     tags: ["Disaster Relief", "Shelter Design", "Public Empowerment", "Competition"],
     desc: "Emergency disaster shelter whose modules double as wearable rescuer backpacks carrying aid to remote evacuation points around Yogyakarta.",
     caption: "Wearable rescuer backpacks that assemble into shelters · CAREDS 2nd winner",
-    highlight: "Catastrophe Haven merges the hike rescuers' carriage into shelter modules, so teams can deliver aid and assemble emergency shelters at remote safe points within hours, despite the field conditions that obstruct relief.",
+    highlight: "Catastrophe Haven turns the backpacks of rescue teams into shelter modules, so teams that hike to remote safe points can bring aid and build emergency shelters there within hours.",
     long: [
       "Disasters around Mount Merapi and Yogyakarta have displaced hundreds of thousands of people, scattering them across assembly points that are often remote and difficult to reach by vehicle. Volcanic ash, pyroclastic flows, and damaged roads make immediate shelter and aid delivery a persistent challenge.",
       "The proposal turns rescuers' backpacks into the shelter itself. Lightweight HDPE modules carry medicine and rescue tools on the way in, then join through wire-rope tension into arcs that form shelters, communal kitchens, medical units, and spaces for schooling and play. The project was awarded Second Winner of the CAREDS Disaster Shelter Competition 2019 and exhibited at the IAI National Conference 2022.",
@@ -1389,10 +1409,10 @@ const projects = [
     id: "15",
     title: "Jakarta TOD Gentle Density",
     italicWord: "Gentle Density",
-    tags: ["Research", "C#","Java Script","Python"],
+    tags: ["Research", "C#","JavaScript","Python"],
     desc: "Parametric housing model exploring gentle density and missing-middle typologies around Jakarta's Tanah Abang transit-oriented development.",
     caption: "Missing-middle housing around Tanah Abang TOD",
-    highlight: "Using parametric design tools, the project generates housing solutions that balance affordability, density, and transit accessibility in the rapidly growing Jakarta metropolitan region.", 
+    highlight: "A parametric model that generates housing around the Tanah Abang transit station, testing how affordability, density, and access to transit can be balanced in Jakarta.", 
     long: "Affordable housing near transit in Jakarta is increasingly scarce due to rapid urbanization and limited housing diversity. This research proposes gentle density, combining missing-middle housing with selective high-rise development to support inclusive growth. Focusing on the Tanah Abang TOD, a parametric workflow in Rhino and Grasshopper evaluates transit access and affordability to generate housing typologies. ",
     year: "2023",
     prototype: {
@@ -1408,7 +1428,7 @@ const projects = [
     images: [
       { src: "Image/Project_8/04_DH_Proj8.jpg", 
         title: "Missing Middle Housing",
-        text: "Jakarta's rapid population growth and Generation Z's rising dominance in the housing market expose a critical gap in the city's residential landscape. Caught between dense informal kampung settlements and large-scale high-rise developments, Jakarta lacks the gradations of scale, affordability, and tenure that a growing and diverse population demands. Missing middle housing, encompassing mid-scale typologies such as townhouses, low-rise apartments, and courtyard housing, offers a vital bridge between these two extremes, providing adaptable and affordable options for younger residents entering the market. Addressing this gap is central to building more equitable and livable urban neighborhoods across Jakarta.",   
+        text: "Jakarta's population keeps growing, and Generation Z is becoming a large share of new home buyers. Most housing in the city is either dense informal kampung or large high-rise developments, with little in between in scale, price, or tenure. Missing middle housing, such as townhouses, low-rise apartments, and courtyard housing, fills that gap with mid-scale homes that younger residents can afford.",   
         reverse: false,
         layout: "single"
       },
@@ -1419,13 +1439,13 @@ const projects = [
       },
       { src: "Image/Project_8/08_DH_Proj8.jpg", 
         title: "Housing Model Generation",
-        text: "This model adopts an established method of generating building mass from a population density map (PDM), calculating building heights through empirical statistics on average area per person. By inputting forecasted population data into the building mass generation model, a three-dimensional master plan of the pilot project is produced, translating demographic projections directly into spatial form and enabling a data-driven approach to urban massing and density distribution.",   
+        text: "The model generates building mass from a population density map (PDM). Building heights come from statistics on the average floor area per person, so entering the forecast population produces a 3D master plan of the pilot area.",   
         reverse: true,
         layout: "single"
       },
       // { src: "Image/Project_8/02_DH_Proj8.jpg", 
       //   title: "Computational Workflow - Ramhan Island  Planning",
-      //   text: "Developed for Emaar, Ramhan Island centers on reconfiguring an existing reclaimed island into a high-end luxury destination. The computational workflow drives the redesign of the island's overall configuration — optimizing shoreline geometry, land use distribution, and built form placement to elevate the development's market positioning while delivering the spatial quality and exclusivity expected of a world-class luxury resort." ,  
+      //   text: "For Emaar, the workflow reshapes an existing reclaimed island into a luxury resort. It adjusts the shoreline geometry, the distribution of land uses, and the placement of buildings, and reports the sellable area and waterfront frontage of each version." ,  
       //   reverse: false,
       //   layout: "single"
       // },
@@ -1445,13 +1465,13 @@ const projects = [
         layout: "full",
         src: "Image/Project_8/07_DH_Proj8.svg",
         title: "Massing Quality Improvement",
-        text: ["Compactness is adopted as a core spatial metric to guide design quality across the plan. By measuring the shape property of all visible space relative to a circle, compactness identifies zones where an observer's spatial experience is continuous and consistent. Using the isoperimetric quotient at every point in the plan, areas scoring closer to 1 are prioritized in the design enhancement strategy, as they indicate more spatially coherent and perceptually comfortable environments for occupants and pedestrians alike."],
+        text: ["Compactness compares the space visible from each point with a circle, using the isoperimetric quotient. Points with values closer to 1 look onto a more continuous and coherent space, and these areas are given priority when the massing is improved."],
       },
             {
         layout: "full",
         src: "Image/Project_8/05_DH_Proj8_2.mp4",
       //   title: "Design Improvement Plan",
-      //   text: ["The design improvement strategy examines the balance between maintained units and saleable area, identifying opportunities to reorganize the residential program without sacrificing overall yield. Through iterative design testing, unit configurations are refined to maximize saleable keys while preserving the quality, exclusivity, and lifestyle amenities that define Ramhan Island's luxury offering."],
+      //   text: ["The improvement plan compares the units kept from the existing plan with the saleable area. The residential program is reorganized and the unit configurations are tested again, to add saleable keys without lowering the overall yield or removing amenities."],
        },
        {
         layout: "full",
@@ -1462,7 +1482,7 @@ const projects = [
 
       { src: "Image/Project_8/09_DH_Proj8.jpg", 
         title: "Procedural Design Iteration",
-        text: "The procedural design iteration synthesizes all parameters and goals into a unified generative workflow, where spatial metrics including visibility, compactness, and population density are continuously tested and refined across successive design cycles. Each iteration accommodates programmatic, environmental, and experiential targets simultaneously, allowing the design to evolve responsively toward a solution that balances density, liveability, and spatial quality. The result is a coherent built form that is not arrived at arbitrarily, but shaped and validated through a structured, data-informed design process.",   
+        text: "Each design iteration combines all the parameters and goals. Visibility, compactness, and population density are measured again after every change, and the iterations continue until the massing meets the density target while keeping the visibility and compactness scores high.",   
         reverse: true,
         layout: "single"
       },
@@ -1475,7 +1495,7 @@ const projects = [
     tags: ["Master Plan", "Eco-Tourism", "Landscape", "Hospitality"],
     desc: "Conceptual master plan for a 645.9-hectare eco-tourism resort on the coast of North Sulawesi, Indonesia.",
     caption: "Coastal and forest eco-resort master plan, North Sulawesi",
-    highlight: "Immerse in Nature, Discover a Unique Destination. Manado Kema Resort envisions a world-class coastal destination and forest resort community in Eastern Indonesia, built on four pillars: nature, sustainability, destination, and culture.",
+    highlight: "A master plan for a coastal and forest resort in North Sulawesi, organized around four themes: nature, sustainability, destination, and culture.",
     long: [
       "Situated 50 minutes from Sam Ratulangi Airport and 20 minutes from Manado, the 645.9-hectare site stretches from the Molucca Sea coast to forested hills facing Mt. Klabat and Mt. Tongkoko. The master plan adopts a minimal intervention strategy, concentrating development on gentle terrain while keeping streams, forest, and mangroves as a continuous green structure, and reserving land banks for future growth.",
       "Development unfolds in three phases. Phase One activates 85.3 hectares around a natural cove with a resort anchor, diving center, villas, and a village center reachable by land and sea. Phase Two extends into the hill-savannah with holiday homes, family compounds, and a botanical garden, while Phase Three turns toward forest conservation with nurseries, eco-lodges, and premium retreats. Prepared at Surbana Jurong.",
@@ -1521,19 +1541,19 @@ const projects = [
     tags: ["Research", "C#", "Python", "Planning Modelling"],
     desc: "Integrating spatial data, modeling, and scenario testing to guide design and market decisions",
     caption: "Data-driven masterplan strategy, Saudi Arabia",
-    highlight: "The project leveraged custom computational workflows to optimize parcel configurations, infrastructure alignments, and waterfront frontage, creating resilient and market-responsive urban development strategies.",
-    long: "Custom computational tools were developed to organize spatial, environmental, and market inputs into a flexible decision-making workflow, enabling rapid testing of design parameters, infrastructure alignments, and development scenarios tailored to Middle East contexts. Spatial modeling and scenario testing optimized land use, parcel configuration, and waterfront frontage to maximize sellable value while maintaining environmental performance and long-term identity, aligning design decisions with market demand and phasing strategies.",
+    highlight: "A masterplan strategy in Saudi Arabia, where custom computational tools tested parcel layouts, infrastructure alignments, and waterfront frontage against market demand.",
+    long: "Spatial, environmental, and market inputs were brought into one set of computational tools, so parcel layouts, road and utility alignments, and development scenarios could be tested quickly. Each option was compared by sellable value, waterfront frontage, and environmental performance to inform the land use plan and the phasing.",
     year: "2023",
     medium: "Computational Design",
     image: "Image/Project_9/11_DH_Proj9.jpg",
     thumb: "Image/Thumb/16.webp", // index page tile
     location: "Saudi Arabia",
-    status: "On Progress",
+    status: "In Progress",
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",
     images: [
       // { src: "Image/Project_9/02_DH_Proj9.jpg", 
       //   title: "Computational Workflow - Ramhan Island  Planning",
-      //   text: "Developed for Emaar, Ramhan Island centers on reconfiguring an existing reclaimed island into a high-end luxury destination. The computational workflow drives the redesign of the island's overall configuration — optimizing shoreline geometry, land use distribution, and built form placement to elevate the development's market positioning while delivering the spatial quality and exclusivity expected of a world-class luxury resort." ,  
+      //   text: "For Emaar, the workflow reshapes an existing reclaimed island into a luxury resort. It adjusts the shoreline geometry, the distribution of land uses, and the placement of buildings, and reports the sellable area and waterfront frontage of each version." ,  
       //   reverse: false,
       //   layout: "single"
       // },
@@ -1547,7 +1567,7 @@ const projects = [
       //   layout: "full",
       //   src: "Image/Project_9/05_DH_Proj9.jpg",
       //   title: "Design Improvement Plan",
-      //   text: ["The design improvement strategy examines the balance between maintained units and saleable area, identifying opportunities to reorganize the residential program without sacrificing overall yield. Through iterative design testing, unit configurations are refined to maximize saleable keys while preserving the quality, exclusivity, and lifestyle amenities that define Ramhan Island's luxury offering."],
+      //   text: ["The improvement plan compares the units kept from the existing plan with the saleable area. The residential program is reorganized and the unit configurations are tested again, to add saleable keys without lowering the overall yield or removing amenities."],
       // },
       // {
       //   layout: "full",
@@ -1564,19 +1584,19 @@ const projects = [
     tags: ["Research", "C#", "Python", "Planning Modelling"],
     desc: "Integrating spatial data, modeling, and scenario testing to guide design and market decisions",
     caption: "Computational planning for Ramhan Island, Abu Dhabi",
-    highlight: "The project leveraged custom computational workflows to optimize parcel configurations, infrastructure alignments, and waterfront frontage, creating resilient and market-responsive urban development strategies.",
-    long: "Custom computational tools were developed to organize spatial, environmental, and market inputs into a flexible decision-making workflow, enabling rapid testing of design parameters, infrastructure alignments, and development scenarios tailored to Middle East contexts. Spatial modeling and scenario testing optimized land use, parcel configuration, and waterfront frontage to maximize sellable value while maintaining environmental performance and long-term identity, aligning design decisions with market demand and phasing strategies.",
+    highlight: "Computational planning for Ramhan Island in Abu Dhabi, developed for Emaar to reshape an existing reclaimed island into a luxury resort.",
+    long: "Custom tools tested how the shoreline, land uses, and buildings on the island could be rearranged. Each option was measured by sellable area, number of units, and waterfront frontage, so the team could compare layouts before choosing one to develop.",
     year: "2023",
     medium: "Computational Design",
     image: "Image/Project_9/01_DH_Proj9.jpg",
     thumb: "Image/Thumb/17.webp", // index page tile
     location: "Abu Dhabi, UAE",
-    status: "On Progress",
+    status: "In Progress",
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",
     images: [
       { src: "Image/Project_9/02_DH_Proj9.jpg", 
         title: "Computational Workflow - Ramhan Island  Planning",
-        text: "Developed for Emaar, Ramhan Island centers on reconfiguring an existing reclaimed island into a high-end luxury destination. The computational workflow drives the redesign of the island's overall configuration — optimizing shoreline geometry, land use distribution, and built form placement to elevate the development's market positioning while delivering the spatial quality and exclusivity expected of a world-class luxury resort." ,  
+        text: "For Emaar, the workflow reshapes an existing reclaimed island into a luxury resort. It adjusts the shoreline geometry, the distribution of land uses, and the placement of buildings, and reports the sellable area and waterfront frontage of each version." ,  
         reverse: false,
         layout: "single"
       },
@@ -1590,7 +1610,7 @@ const projects = [
         layout: "full",
         src: "Image/Project_9/05_DH_Proj9.svg",
         title: "Design Improvement Plan",
-        text: ["The design improvement strategy examines the balance between maintained units and saleable area, identifying opportunities to reorganize the residential program without sacrificing overall yield. Through iterative design testing, unit configurations are refined to maximize saleable keys while preserving the quality, exclusivity, and lifestyle amenities that define Ramhan Island's luxury offering."],
+        text: ["The improvement plan compares the units kept from the existing plan with the saleable area. The residential program is reorganized and the unit configurations are tested again, to add saleable keys without lowering the overall yield or removing amenities."],
       },
       {
         layout: "full",
@@ -1607,19 +1627,19 @@ const projects = [
     tags: ["Research", "C#", "Python", "Planning Modelling"],
     desc: "Integrating spatial data, modeling, and scenario testing to guide design and market decisions",
     caption: "Resort island planning for Eagle Hills, Abu Dhabi",
-    highlight: "The project leveraged custom computational workflows to optimize parcel configurations, infrastructure alignments, and waterfront frontage, creating resilient and market-responsive urban development strategies.",
-    long: "Custom computational tools were developed to organize spatial, environmental, and market inputs into a flexible decision-making workflow, enabling rapid testing of design parameters, infrastructure alignments, and development scenarios tailored to Middle East contexts. Spatial modeling and scenario testing optimized land use, parcel configuration, and waterfront frontage to maximize sellable value while maintaining environmental performance and long-term identity, aligning design decisions with market demand and phasing strategies.",
+    highlight: "Computational planning for Lulu Island in Abu Dhabi, developed for Eagle Hills as a resort island of signature buildings and waterfront homes.",
+    long: "Custom tools tested site layouts, unit distribution, and landscape on the island. Each option was measured by sellable area and the space left for amenities, so the team could compare layouts before choosing one to develop.",
     year: "2023",
     medium: "Computational Design",
     image: "Image/Project_9/12_DH_Proj9.jpg",
     thumb: "Image/Thumb/18.webp", // index page tile
     location: "Abu Dhabi, UAE",
-    status: "On Progress",
+    status: "In Progress",
     color: "linear-gradient(160deg, #3d4e1f 0%, #5a7225 100%)",
     images: [
       { src: "Image/Project_9/09_DH_Proj9.jpg", 
         title: "Computational Workflow - Lulu Island  Planning",
-        text: "Developed for Eagle Hills, Lulu Island is envisioned as a high-end resort destination defined by signature architecture and curated waterfront living. The computational workflow integrates parametric design tools to optimize site planning, unit distribution, and landscape performance ensuring the island's built form responds coherently to its coastal context while meeting the programmatic and aesthetic ambitions of a world-class luxury development.",   
+        text: "For Eagle Hills, the workflow uses parametric tools to lay out the site, distribute the units, and place the landscape, so the buildings follow the shape of the coast while meeting the program of the resort.",   
         reverse: false,
         layout: "single"
       },
@@ -1629,7 +1649,7 @@ const projects = [
       },
       { src: "Image/Project_9/04_DH_Proj9.svg", 
         title: "Economical Improvement Plan and Execution",
-        text: "The economical improvement strategy focuses on maximizing saleable area without compromising the quality of amenities or the resort experience. Through iterative computational analysis, the plan redistributes programmatic elements to reduce inefficiencies, consolidate shared infrastructure, and unlock additional developable area — all while preserving the signature character and consumer expectations central to Lulu Island's luxury positioning.",   
+        text: "The plan looks for more saleable area without reducing the amenities. Programs are redistributed and shared infrastructure is consolidated, and each round of analysis shows how much developable area is gained.",   
         reverse: true,
         layout: "single"
       },
