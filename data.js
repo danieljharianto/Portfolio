@@ -1051,8 +1051,7 @@ const projects = [
       // },
           {
         layout: "full",
-        src: "Image/Project_3/03_DH_Proj3.jpg",
-        maxWidth: 889, // native size, so the toolbar labels stay close to the description text
+        src: "Image/Project_3/03_DH_Proj3.svg",
         title: "Plugin Capabilities",
         text: ["Planning inputs such as density limits, circulation patterns, land-use allocation, and regulations are turned directly into spatial layouts. Changing an input updates the layout and its measurements in real time, so planners can compare several development scenarios against the regulations and the design goals."],
       },
