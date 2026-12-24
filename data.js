@@ -1022,7 +1022,7 @@ const projects = [
     tags: ["C#", "Python","Grasshopper SDK",".NET Development"],
     desc: "Grasshopper plugin for real-time urban design and planning prototypes.",
     caption: "Grasshopper plugin for real-time urban planning",
-    highlight: "OrangoPlan is a Grasshopper plugin for urban design. It generates street networks, land-use layouts, building massing, and public spaces, and measures each option, so planners can test many scenarios quickly.",
+    highlight: "Orangoplan is a Grasshopper plugin for urban design. It generates street networks, land-use layouts, building massing, and public spaces, and measures each option, so planners can test many scenarios quickly.",
     long: "The plugin contains components to model, analyze, and visualize an urban plan, from the street network and land-use layout to building massing, public space, and infrastructure.",
     year: "2024",
     medium: "Software / Plugin",
