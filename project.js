@@ -31,7 +31,13 @@ document.getElementById('projectMetadata').innerHTML = [['Medium', p.medium], ['
 // 6. Cover — real image or gradient placeholder
 const cover = document.getElementById('projectCover');
 
-if (p.video) {
+if (/\.mp4$/i.test(p.video || '')) {
+  // Local cover video: silent loop, like the clips in the image grid
+  cover.innerHTML = `<div class="project-cover-video"><video src="${p.video}" poster="Image/Cover/${p.id}_1440.webp" aria-label="${p.title}" autoplay muted loop playsinline></video></div>`;
+  const coverVideo = cover.querySelector('video');
+  coverVideo.muted = true;
+  coverVideo.play().catch(error => { if (error.name === 'NotAllowedError') coverVideo.controls = true; });
+} else if (p.video) {
   cover.innerHTML = `<div class="project-cover-video"><iframe src="${p.video}" title="${p.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
 } else if (p.image) {
   const image = document.createElement('img');

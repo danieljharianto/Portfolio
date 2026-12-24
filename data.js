@@ -1032,7 +1032,7 @@ const projects = [
       url: "https://danieljharianto.github.io/OrangoplanDocs/",
       label: "Plugin Documentation"  
     },
-    video: "https://www.youtube.com/embed/K9SeA-3_E0w?autoplay=1&mute=1",
+    video: "Image/Project_3/06_DH_Proj3.mp4", // teaser; earlier version: https://www.youtube.com/embed/K9SeA-3_E0w
     location: "Cambridge, MA",
     status: "Ongoing",
     color: "radial-gradient(ellipse at top left, #566830 0%, #2c3816 100%)",
@@ -1055,17 +1055,25 @@ const projects = [
         title: "Plugin Capabilities",
         text: ["Planning inputs such as density limits, circulation patterns, land-use allocation, and regulations are turned directly into spatial layouts. Changing an input updates the layout and its measurements in real time, so planners can compare several development scenarios against the regulations and the design goals."],
       },
-          {
+      {
         layout: "full",
-        src: "Image/Project_3/04_DH_Proj3.jpg",
-        // title: "Full Width View",
-        // text: ["Description that sits below the full-width image."],
+        src: "Image/Project_3/07_DH_Proj3.mp4",
+        title: "Comparing Land Uses",
+        text: "Sliders change the number of floors per land use. The massing and the floor area chart in the viewport update together.",
       },
-                {
-        layout: "full",
-        src: "Image/Project_3/05_DH_Proj3.jpg",
-        // title: "Full Width View",
-        // text: ["Description that sits below the full-width image."],
+      {
+        layout: "duo",
+        images: [
+          { src: "Image/Project_3/08_DH_Proj3.mp4", title: "Massing and Floor Area", text: "The floors of each building type are set with a slider, and the total gross floor area follows." },
+          { src: "Image/Project_3/09_DH_Proj3.mp4", title: "Street Sections to Plan", text: "Sidewalk and lane widths come from a table. The sections and the street plan are redrawn from the same values." },
+        ],
+      },
+      {
+        layout: "duo",
+        images: [
+          { src: "Image/Project_3/10_DH_Proj3.mp4", title: "Walking Access", text: "Each plot is colored by the shop and amenity floor area within walking distance along the streets." },
+          { src: "Image/Project_3/11_DH_Proj3.mp4", title: "Plot Subdivision", text: "Blocks are cut into smaller lots step by step, colored by lot size." },
+        ],
       },
     ],
   },
