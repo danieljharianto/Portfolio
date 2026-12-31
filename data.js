@@ -201,6 +201,12 @@ const projects = [
     status: "Completed",
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
     images: [
+      { src: "Image/Project_20/33_DH_Proj20.jpg",
+        title: "One Unit, Many Forms",
+        text: "All six modules are the same part. None of them is designed to be a tower, an arm, or a leg; that role comes only from how they are connected and moved. The same units can stand up as towers, pick up passive modules, or join into a chain that moves on the floor, as the video below shows.",
+        reverse: false,
+        layout: "single"
+      },
       {
         layout: "full",
         src: "Image/Project_20/24_DH_Proj20.mp4",
@@ -467,6 +473,12 @@ const projects = [
     status: "Completed",
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
     images: [
+      { src: "Image/Project_13/05_DH_Proj13.jpg",
+        title: "Working Inside Rhino",
+        text: "Changing a model with code usually means leaving it for a script editor. KAINO is docked as a panel beside the Rhino viewport instead, so the request, the answer, and the model stay on one screen. Each task keeps its own chat, and every step ends with a verification view of what was built.",
+        reverse: false,
+        layout: "single"
+      },
       {
         layout: "full",
         src: "Image/Project_13/02_DH_Proj13_3.mp4",
@@ -505,6 +517,12 @@ const projects = [
     status: "Completed",
     color: "linear-gradient(135deg, #3d4e1f 0%, #2c3816 100%)",
     images: [
+      { src: "Image/Project_15/06_DH_Proj15.jpg",
+        title: "Grasshopper Without the Canvas",
+        text: "A Grasshopper definition holds a lot of design knowledge, but it lives in a canvas of wires that most of the team never opens. GH Modifier shows only what a designer needs: the inputs of each definition as fields, sliders, and toggles in a panel, and the results as charts and summaries next to the viewport.",
+        reverse: false,
+        layout: "single"
+      },
       {
         layout: "full",
         src: "Image/Project_15/02_DH_Proj15_2.mp4",
@@ -671,14 +689,15 @@ const projects = [
         title: "Tapping Figures",
         text: "Each numbered figure contains a solenoid that strikes the surface beneath it and a microphone that captures the resulting sound, turning whatever it sits on into a percussion instrument.",
       },
-      {
-        layout: "full",
-        src: "Image/Project_12/15_DH_Proj12.mp4",
-        poster: "Image/Project_12/15_DH_Proj12.jpg",
-        controls: true,
-        title: "Tapping in Rhythm",
-        text: "When a beat plays, each solenoid pushes the cap of its figure down onto the surface and a spring returns it, so every hit is both a movement and a sound. Figures assigned to different drum parts take turns, and the sound of each hit depends on the material underneath. When the tempo rises, from 100 up to 180 bpm, the hits come closer together and each cap still springs back before the next one. Play with sound on.",
-      },
+      // Hidden for now: remove the // marks to show the video again.
+//      {
+//        layout: "full",
+//        src: "Image/Project_12/15_DH_Proj12.mp4",
+//        poster: "Image/Project_12/15_DH_Proj12.jpg",
+//        controls: true,
+//        title: "Tapping in Rhythm",
+//        text: "When a beat plays, each solenoid pushes the cap of its figure down onto the surface and a spring returns it, so every hit is both a movement and a sound. Figures assigned to different drum parts take turns, and the sound of each hit depends on the material underneath. When the tempo rises, from 100 up to 180 bpm, the hits come closer together and each cap still springs back before the next one. Play with sound on.",
+//      },
       {
         layout: "full",
         src: "Image/Project_12/08_DH_Proj12.svg", 
