@@ -476,8 +476,7 @@ const projects = [
       { src: "Image/Project_13/05_DH_Proj13.jpg",
         title: "Working Inside Rhino",
         text: "Changing a model with code usually means leaving it for a script editor. KAINO is docked as a panel beside the Rhino viewport instead, so the request, the answer, and the model stay on one screen. Each task keeps its own chat, and every step ends with a verification view of what was built.",
-        reverse: false,
-        layout: "single"
+        layout: "full"
       },
       {
         layout: "full",
@@ -520,8 +519,7 @@ const projects = [
       { src: "Image/Project_15/06_DH_Proj15.jpg",
         title: "Grasshopper Without the Canvas",
         text: "A Grasshopper definition holds a lot of design knowledge, but it lives in a canvas of wires that most of the team never opens. GH Modifier shows only what a designer needs: the inputs of each definition as fields, sliders, and toggles in a panel, and the results as charts and summaries next to the viewport.",
-        reverse: false,
-        layout: "single"
+        layout: "full"
       },
       {
         layout: "full",
