@@ -191,7 +191,7 @@ const projects = [
     caption: "Modular reconfigurable robot @ MIT",
     highlight: "What if a robot was not fixed to one form? LATTIX is a modular reconfigurable robot made of simple, uniform lattice modules. Six active modules work as two towers that move one after the other, interact with passive modules, or connect into a chain that moves on the floor.",
     long: [
-      "I am interested in objects that are not fixed to one form. Instead of designing a single shape, LATTIX designs a unit that can be repeated, connected, and rearranged, so the form emerges from how the pieces are combined. Like EPFL's Roombots, each module works as a rotating joint; like MIT's M-Blocks, the units are kept simple, cheap, and small enough to print.",
+      "I am interested in objects that are not fixed to one form. Instead of designing a single shape, LATTIX designs a unit that can be repeated, connected, and rearranged, so the form emerges from how the pieces are combined. Each module works as a rotating joint, and the units are kept simple, cheap, and small enough to print.",
     ],
     year: "2026",
     medium: "Modular Robotics / Digital Fabrication",
@@ -243,6 +243,13 @@ const projects = [
         title: "Locomotion",
         text: "The same modules can also be connected into one chain. Lying on the floor, the chain bends at its joints and changes its shape and position, without any new parts.",
       },
+      {
+        layout: "full",
+        src: "Image/Project_20/32_DH_Proj20.mp4",
+        controls: true,
+        title: "Final Presentation",
+        text: "The live demo showed the prepared motions of the two towers, the manual controls, a module picking up a passive module and placing it somewhere else, and the locomotion of the chain.",
+      },
       // {
       //   layout: "full",
       //   src: "Image/Project_20/30_DH_Proj20.mp4",
@@ -277,18 +284,11 @@ const projects = [
       {
         layout: "duo",
         srcs: [
-          "Image/Project_20/04_DH_Proj20.jpg",
+          "Image/Project_20/04_DH_Proj20_2.jpg",
           "Image/Project_20/05_DH_Proj20.mp4",
         ],
         title: "First Prototype",
         text: "The project started with 3D printed modules with magnet pockets on their faces, rearranged by hand to test the connections and the range of configurations.",
-      },
-      {
-        layout: "full",
-        src: "Image/Project_20/32_DH_Proj20.mp4",
-        controls: true,
-        title: "Final Presentation",
-        text: "The live demo showed the prepared motions of the two towers, the manual controls, a module picking up a passive module and placing it somewhere else, and the locomotion of the chain.",
       },
       { layout: "full",
         title: "Future Development",
@@ -671,14 +671,14 @@ const projects = [
         title: "Tapping Figures",
         text: "Each numbered figure contains a solenoid that strikes the surface beneath it and a microphone that captures the resulting sound, turning whatever it sits on into a percussion instrument.",
       },
-      // {
-      //   layout: "full",
-      //   src: "Image/Project_12/15_DH_Proj12.mp4",
-      //   poster: "Image/Project_12/15_DH_Proj12.jpg",
-      //   controls: true,
-      //   title: "Tapping in Rhythm",
-      //   text: "When a beat plays, each solenoid pushes the cap of its figure down onto the surface and a spring returns it, so every hit is both a movement and a sound. Figures assigned to different drum parts take turns, and the sound of each hit depends on the material underneath. When the tempo rises, from 100 up to 180 bpm, the hits come closer together and each cap still springs back before the next one. Play with sound on.",
-      // },
+      {
+        layout: "full",
+        src: "Image/Project_12/15_DH_Proj12.mp4",
+        poster: "Image/Project_12/15_DH_Proj12.jpg",
+        controls: true,
+        title: "Tapping in Rhythm",
+        text: "When a beat plays, each solenoid pushes the cap of its figure down onto the surface and a spring returns it, so every hit is both a movement and a sound. Figures assigned to different drum parts take turns, and the sound of each hit depends on the material underneath. When the tempo rises, from 100 up to 180 bpm, the hits come closer together and each cap still springs back before the next one. Play with sound on.",
+      },
       {
         layout: "full",
         src: "Image/Project_12/08_DH_Proj12.svg", 

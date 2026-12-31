@@ -38,7 +38,48 @@ if (/\.mp4$/i.test(p.video || '')) {
   coverVideo.muted = true;
   coverVideo.play().catch(error => { if (error.name === 'NotAllowedError') coverVideo.controls = true; });
 } else if (p.video) {
-  cover.innerHTML = `<div class="project-cover-video"><iframe src="${p.video}" title="${p.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+  // Embedded video is zoomed to fill the same frame as the image covers, so it plays as a silent looping
+  // background: YouTube's controls would be cut off at the top and bottom anyway.
+  let embed = p.video;
+  const youtubeId = (embed.match(/youtube\.com\/embed\/([\w-]+)/) || [])[1];
+  if (youtubeId) {
+    const url = new URL(embed);
+    Object.entries({ autoplay: 1, mute: 1, controls: 0, loop: 1, playlist: youtubeId, playsinline: 1, rel: 0, disablekb: 1 })
+      .forEach(([key, value]) => url.searchParams.set(key, value));
+    embed = url.toString();
+  }
+  cover.innerHTML = `<div class="project-cover-video project-cover-embed"><iframe src="${embed}" title="${p.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+  if (youtubeId) {
+    // Full-screen button: opens the same video with YouTube's controls and sound, over the whole screen.
+    const openButton = document.createElement('button');
+    openButton.type = 'button';
+    openButton.className = 'cover-fullscreen';
+    openButton.setAttribute('aria-label', 'Play video full screen');
+    openButton.title = 'Full screen';
+    cover.querySelector('.project-cover-embed').append(openButton);
+    openButton.addEventListener('click', () => {
+      const overlay = document.createElement('div');
+      overlay.className = 'video-overlay';
+      overlay.setAttribute('role', 'dialog');
+      overlay.setAttribute('aria-label', p.title);
+      overlay.innerHTML = `<iframe src="https://www.youtube.com/embed/${youtubeId}?autoplay=1&playsinline=1&rel=0" title="${p.title}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><button type="button" class="video-overlay-close" aria-label="Close video">×</button>`;
+      document.body.append(overlay);
+      const close = () => {
+        document.removeEventListener('keydown', onKey);
+        document.removeEventListener('fullscreenchange', onFullscreen);
+        if (document.fullscreenElement === overlay) document.exitFullscreen().catch(() => {});
+        overlay.remove();
+        openButton.focus();
+      };
+      const onKey = event => { if (event.key === 'Escape') close(); };
+      // Leaving the browser's full screen (Esc) also closes the overlay.
+      const onFullscreen = () => { if (!document.fullscreenElement) close(); };
+      overlay.querySelector('.video-overlay-close').addEventListener('click', close);
+      document.addEventListener('keydown', onKey);
+      overlay.querySelector('.video-overlay-close').focus();
+      if (overlay.requestFullscreen) overlay.requestFullscreen().then(() => document.addEventListener('fullscreenchange', onFullscreen)).catch(() => {});
+    });
+  }
 } else if (p.image) {
   const image = document.createElement('img');
   // Sharp copies in two widths; without them (a new project) the original image is used.
@@ -47,6 +88,7 @@ if (/\.mp4$/i.test(p.video || '')) {
   image.srcset = `Image/Cover/${p.id}_1440.webp 1440w, Image/Cover/${p.id}.webp 2880w`;
   image.src = p.image;
   image.alt = p.title;
+  if (p.coverPos) image.style.setProperty('--cover-pos', p.coverPos); // focus point when the capped height crops it
   image.fetchPriority = 'high';
   image.decoding = 'async';
   cover.append(image);
@@ -285,7 +327,7 @@ const pager = document.getElementById('projectPager');
 // Autoplay clips download only when nearly in view, and pause again once off screen
 const lazyVideos = document.querySelectorAll('#projectImageGrid video[data-lazy-src]');
 // Phones get a lighter 1080p copy (same name + _1080) of the largest recordings.
-const phoneCopies = ['02_DH_Proj13_3.mp4', '04_DH_Proj13_2.mp4', '02_DH_Proj15_2.mp4', '05_DH_Proj15.mp4', '02_DH_Proj7_3.mp4'];
+const phoneCopies = ['02_DH_Proj13_3.mp4', '04_DH_Proj13_2.mp4', '02_DH_Proj15_2.mp4', '05_DH_Proj15.mp4', '02_DH_Proj7_3.mp4', '29_DH_Proj20_1.mp4', '29_DH_Proj20_2.mp4'];
 const isPhone = window.matchMedia('(max-width: 600px), (max-height: 500px) and (hover: none)').matches;
 const videoSrc = src => isPhone && phoneCopies.includes(src.split('/').pop()) ? src.replace(/\.mp4$/, '_1080.mp4') : src;
 const startVideo = video => {

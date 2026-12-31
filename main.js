@@ -63,7 +63,7 @@ const cards = projects.map((project, index) => {
 });
 // Thumbnail veil (after the ecosistemaurbano.com opening): the tile shows one of the project's themes,
 // flashes a line pattern, passes through a green tint, and reveals its image again.
-// It plays once as each tile scrolls into view, then now and then on a random visible tile that is not hovered.
+// It plays once as each tile scrolls into view.
 const veilPatterns = ['is-stripes', 'is-rings'];
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pick = list => list[Math.floor(Math.random() * list.length)];
@@ -119,12 +119,7 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
     item.card.addEventListener('focus', clear);
     seen.observe(item.card);
   });
-  const idle = () => {
-    const candidates = [...onScreen].filter(({ card }) => !card.hidden && !card.matches(':hover, :focus-visible') && !playing.has(card));
-    if (candidates.length && !document.hidden) playVeil(pick(candidates));
-    setTimeout(idle, 2500 + Math.random() * 3000);
-  };
-  setTimeout(idle, 4000);
+  // The veil plays once per tile; no idle replays, so the images stay visible while browsing.
 }
 function filterProjects(category) {
   let visible = 0;
@@ -142,7 +137,7 @@ filterProjects('all');
 // Featured projects rotate automatically every five seconds.
 const heroContainer = document.getElementById('heroSlides');
 if (heroContainer) {
-  const featured = ['23', '05', '08', '13', '02'].map(id => projects.find(project => project.id === id)).filter(project => project?.image);
+  const featured = ['22', '11', '13', '16', '04'].map(id => projects.find(project => project.id === id)).filter(project => project?.image);
   let activeSlide = 0;
   const dots = document.getElementById('heroDots');
   const slides = featured.map((project, index) => {
