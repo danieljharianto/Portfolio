@@ -83,7 +83,10 @@ h1 { max-width: 529px; font-size: var(--heading-size); font-weight: 400; line-he
   text-shadow: -1.2px 0 #fff, 1.2px 0 #fff, 0 -1.2px #fff, 0 1.2px #fff, -.9px -.9px #fff, .9px -.9px #fff, -.9px .9px #fff, .9px .9px #fff; }
 .project-intro.is-tint .intro-word { opacity: 0; }
 .project-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.001); transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
-.project-card:hover .project-img, .project-card:focus-visible .project-img { transform: scale(1.03); }
+/* Hover zoom is for mice only: on touch screens a scrolling finger would trigger it and the thumbnails would grow and shrink. */
+@media (hover: hover) {
+  .project-card:hover .project-img, .project-card:focus-visible .project-img { transform: scale(1.03); }
+}
 .project-caption { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding: 40px 16px 14px; background: linear-gradient(rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, .65)); opacity: 0; transition: opacity .25s; }
 .project-card:hover .project-caption, .project-card:focus-visible .project-caption { opacity: 1; }
 .project-card:focus-visible { outline-offset: -4px; }
@@ -246,10 +249,12 @@ body { --logo-width: 320px; }
   .footer-links a { padding: 12px 0; }
 }
 
-/* Homepage on phones: the slideshow is shorter and the filters stay on one row that scrolls sideways. */
+/* Homepage on phones: the slideshow's height follows the screen width, not its height, so it stays the same size
+   when the browser's address bar hides or returns while scrolling. The slideshow is shorter and the filters stay on one row that scrolls sideways. */
 @media (max-width: 600px) {
   .home-page .home-cover { height: auto; min-height: 0; }
-  .home-page .home-slideshow { flex: none; height: 55vh; height: 55svh; }
+  .home-page .home-slideshow { flex: none; height: auto; }
+  .home-page .hero-slides { height: auto; aspect-ratio: 1 / 1; }
   .work-toolbar { align-items: center; }
   .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-right: 24px; mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent); }
   .filters::-webkit-scrollbar { display: none; }

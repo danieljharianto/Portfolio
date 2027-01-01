@@ -119,11 +119,7 @@ body { --detail-width: 1200px; }
 /* Duo blocks with a ratio: both media share one shape, whatever their source size. */
 .image-block-duo-photos[style*="--ratio"] :is(img, video) { aspect-ratio: var(--ratio); object-fit: cover; }
 /* SVG diagrams are drawn at their column width (1200px full) with 13px labels (same as .detail-metadata).
-   On small screens they scroll sideways instead of shrinking, so labels stay that size. */
-@media (max-width: 1000px) {
-  .grid-img-inner:has(> img[src$=".svg"]) { overflow-x: auto; }
-  .grid-img-inner > img[src$=".svg"] { width: auto; max-width: none; }
-}
+   On small screens they shrink to fit like every other image; being vectors, they stay sharp when pinch-zoomed. */
 
 /* Outline for white screenshots and recordings (border: true on a full block). */
 /* Drawn on top of the media, so the line never fades on one side when the width is a fraction of a pixel. */
@@ -147,12 +143,7 @@ body { --detail-width: 1200px; }
   .image-block .image-block-desc { order: 1; }
   .image-block { gap: 14px; padding-top: 20px; }
   .image-block-duo-photos { gap: 24px; }
-  /* Wide diagrams scroll out to both screen edges, so it is clear that they continue. */
-  .image-block:not(.image-block--border) .grid-img-inner.is-scrollable { margin-inline: calc(var(--page-margin-x) * -1); padding-inline: var(--page-margin-x); }
 }
-.grid-img-inner.is-scrollable { -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
-.scroll-hint { display: flex; align-items: center; gap: 6px; margin: 10px 0 0; font-size: 13px; line-height: 1.3; color: rgba(0, 0, 0, .6); }
-.scroll-hint .icon { transform: scaleX(-1); }
 
 /* Project pages: every cover gets the same shape (the covers' 2560:1111) and a capped height,
    so the title and year already show on the first screen. The header is shared (portfolio.css). */

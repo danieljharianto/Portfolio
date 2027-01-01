@@ -352,25 +352,4 @@ document.querySelectorAll('#projectImageGrid img').forEach(img => {
   img.decoding = 'async';
 });
 
-// Diagrams wider than the screen scroll sideways: say so below them, only while they really overflow
-const diagrams = [...document.querySelectorAll('#projectImageGrid .grid-img-inner > img[src$=".svg"]')].map(img => img.parentElement);
-const updateScrollHints = () => diagrams.forEach(box => {
-  const scrollable = box.scrollWidth > box.clientWidth + 8 && getComputedStyle(box).overflowX === 'auto';
-  let hint = box.nextElementSibling;
-  if (scrollable === Boolean(hint)) return;
-  box.classList.toggle('is-scrollable', scrollable);
-  if (!scrollable) { hint.remove(); box.removeAttribute('tabindex'); return; }
-  box.tabIndex = 0;
-  hint = document.createElement('p');
-  hint.className = 'scroll-hint';
-  hint.innerHTML = 'Swipe to see the full diagram <span class="icon icon-back" aria-hidden="true"></span>';
-  box.after(hint);
-});
-diagrams.forEach(box => {
-  const img = box.firstElementChild;
-  if (img.complete) updateScrollHints();
-  else img.addEventListener('load', updateScrollHints, { once: true });
-});
-window.addEventListener('resize', updateScrollHints);
-
 })();
